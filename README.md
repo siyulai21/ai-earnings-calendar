@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Fri, Nov 27, 2026–Thu, Dec 03, 2026 · Verified: 2026-11-27 09:06 AM PST**
+**Next 7 days: Sat, Nov 28, 2026–Fri, Dec 04, 2026 · Verified: 2026-11-28 08:58 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Fri, Nov 27, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Sat, Nov 28, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -12,7 +12,7 @@ Regions follow the selected IBKR watchlist groups: US AI, Korean AI, Japan AI, T
 
 Results releases and earnings calls are separate events. Before/after market open/close uses the relevant exchange; U.S. regular hours are 6:30 a.m.–1:00 p.m. Pacific. Session labels do not establish an exact release minute.
 
-**14 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
+**13 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
 
 [United States](#united-states) · [Korea](#korea) · [Japan](#japan) · [Taiwan](#taiwan) · [Europe](#europe)
 
@@ -39,10 +39,7 @@ Results releases and earnings calls are separate events. Before/after market ope
 
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
-| 🟡 **POSSIBLY TODAY** · **Unitika** | 3103 | Mon, Nov 09, 2026 · 6:00 pm PST | Analyst and institutional half-year results telephone briefing: 🟡 **POSSIBLY TODAY** — Possible Thu, Nov 26, 2026 through Fri, Nov 27, 2026 PST; time unpublished (source date 2026-11-27, Asia/Tokyo) | [TDnet disclosure index (Japan release time)](https://www.release.tdnet.info/inbs/I_list_008_20261110.html), [Filed financial results (PDF)](https://www.release.tdnet.info/inbs/140120261110570474.pdf), [Company calendar; morning release clock](https://www.unitika.co.jp/ir/ir-calendar/), [Issuer half-year release announcing the telephone briefing date](https://www.unitika.co.jp/news/io-pdf/261110.pdf), [Issuer briefing deck dated November 27 JST](https://www.unitika.co.jp/news/io-pdf/m20261127.pdf), [TDnet index for the posted deck](https://www.release.tdnet.info/inbs/I_list_001_20261127.html) |
 | Tri Chemical Laboratories | 4369 | Possible Sun, Nov 29, 2026 through Mon, Nov 30, 2026 PST; time unpublished (source date 2026-11-30, Asia/Tokyo) | No separate call or briefing schedule verified | [Company Japanese IR calendar](https://www.trichemical.com/ir/calendar.html), [JPX October quarter-end schedule workbook](https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx) |
-
-- **3103:** The results release is historical. The Nov 27 JST telephone briefing can fall Thu Nov 26 or Fri Nov 27 PST. The company gives no briefing clock.
 
 - **4369:** The Nov 30 Japan-local release date overlaps Sun Nov 29 and Mon Nov 30 PST. The issuer has published the date.
 
@@ -98,7 +95,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Oracle (ORCL, United States):** RTT lists Dec 3 with an estimated after-close session. Other calendars estimate Dec 9 and Dec 14. Oracle’s investor calendar and announcement index do not establish a Q2 date or time yet. **Possible Thu, Dec 03, 2026 PST; time unpublished (source date 2026-12-03, America/Los_Angeles).** [Oracle events calendar](https://investor.oracle.com/events-and-presentations/default.aspx), [Dec 3 calendar estimate](https://www.rttnews.com/calendar/earnings.aspx?Date=03-Dec-2026&PageNum=3), [Dec 9 estimate](https://www.aries.com/us/en/stocks/ORCL/earnings), [Dec 14 estimate](https://www.marketbeat.com/earnings/reports/2026-12-14-oracle-co-stock/)
 
-All five selected IBKR watchlists refreshed Nov 27. US AI now has 74 entries, including two additions since the last published refresh. Korea has 31, Japan 67, Taiwan 57, and Europe 10, for 239 entries before issuer deduplication. Screening used 39 global calendar pages for Nov 27–Dec 4, current JPX and TDnet, company-level Korean filing indices, and TWSE and TPEx conference disclosures and linked issuer materials. The Korean regional IR calendar returned HTTP 404 and its supplemental daily site denied access. All 31 individual filing indices and the new LG Chem DART filing were checked. Regional advance coverage remains partial. Other direct-site access errors were covered by browsable issuer announcements or public exchange disclosures where available.
+All five selected IBKR watchlists refreshed Nov 28. Membership matched Nov 27 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, for 239 entries before issuer deduplication). Screening used 35 global calendar pages for Nov 28–Dec 5, current JPX and TDnet, 31 Korean company filing indices, and TWSE and TPEx disclosures, conference schedules and issuer materials. Korea’s regional IR calendar and its date pages returned HTTP 404, and its supplementary daily site returned HTTP 403. The known LG Chem meetings remain supported by the original DART filing. Independent regional advance coverage remains partial. Some direct issuer pages denied access; public exchange notices, issuer PDFs or browsable company calendars covered those checks. No verified date or time changed.
 
 ## Schedule changes
 
