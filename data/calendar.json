@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-03 09:46 AM PST",
+  "updated_at_pacific": "2026-12-04 10:46 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -1107,13 +1107,21 @@
         {
           "label": "Company published Q3 results date",
           "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+        },
+        {
+          "label": "Samsung investor events calendar",
+          "url": "https://www.samsung.com/global/ir/ir-events-presentations/events/"
+        },
+        {
+          "label": "Samsung Korea investor events calendar",
+          "url": "https://www.samsung.com/sec/ir/ir-events-presentations/events/"
         }
       ],
-      "checked_on": "2026-10-29",
+      "checked_on": "2026-12-04",
       "confidence": "Source-backed scheduled event; unknown release timing stated separately",
       "verification": {
-        "attempted_on": "2026-10-29",
-        "status": "Primary source timing rechecked; see source and component notes."
+        "attempted_on": "2026-12-04",
+        "status": "The company’s Korean and global event calendars list the Q3 roadshow dates. The time zone and meeting clocks are unpublished."
       },
       "notes": "ETFShopping estimates Oct 28 KST; the company notice explicitly schedules the full-results call on Oct 29 at 10:00 KST. The estimate does not establish a separate release timestamp. The release date is now issuer-published, possible Oct 28–29 PDT; do not infer its clock from the Oct 28 Pacific call.",
       "schedule_history": [
@@ -1123,6 +1131,18 @@
           "release": {
             "note": "Separate full-results release time unpublished; preliminary guidance is a separate earlier event"
           }
+        }
+      ],
+      "presentations": [
+        {
+          "label": "Q3 overseas investor roadshow",
+          "type": "presentation",
+          "possible_pacific_dates": [
+            "2026-12-01",
+            "2026-12-05"
+          ],
+          "note": "Samsung lists Dec 2–4 without a venue, time zone or appointment times. The Pacific range allows a one-day shift in either direction.",
+          "source_timing": "Issuer IR lists 3Q26 Overseas NDR on Dec 2–4, 2026. The source does not give a venue, time zone or clock."
         }
       ]
     },
@@ -1413,11 +1433,11 @@
           "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
         }
       ],
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "confidence": "Source-backed scheduled event; unknown release timing stated separately",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Current exchange listing reconfirms the KGI date and clock and links the previously verified Q3 deck."
+        "attempted_on": "2026-12-04",
+        "status": "The current exchange notice repeats the KGI date, clock and previously checked Q3 slides."
       },
       "presentations": [
         {
@@ -4393,11 +4413,11 @@
         }
       ],
       "notes": "Consolidated results posted Mon Nov 9 at 10:58 p.m. PST. UBS meetings fall Wed Nov 11 and Thu Nov 12 PST. J.P. Morgan meetings fall Mon Nov 16 and Tue Nov 17 PST. Individual appointment times remain unpublished. A later Taishin briefing is Tue Nov 24 at 11:15 p.m. PST. The separate Yuanta Q3 recap is Tue Dec 1 at 11:00 p.m. PST.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "confidence": "Issuer/exchange-published dated schedule; unpublished components remain explicit",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Current exchange listing reconfirms the Nomura presentation at 09:00 Singapore time. The issuer names Q3 in the disclosure and now links the presentation deck."
+        "attempted_on": "2026-12-04",
+        "status": "The current exchange notice repeats the Nomura date and Singapore time, explicitly identifies Q3 and links the same presentation materials."
       },
       "presentations": [
         {
@@ -6754,10 +6774,10 @@
         }
       ],
       "confidence": "Exchange-affiliated calendar confirms briefing scope and local timing.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Issuer notice continues to confirm the joint Yuanta G2C+ briefing start and quarterly agenda."
+        "attempted_on": "2026-12-04",
+        "status": "The current issuer filing repeats the Yuanta joint briefing start and Q3 agenda. Individual speaker slots are unpublished."
       },
       "presentations": [
         {
@@ -6815,10 +6835,10 @@
         }
       ],
       "confidence": "Exchange-affiliated calendar and issuer results disclosure corroborate separate events.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Issuer notice continues to confirm the joint Yuanta G2C+ briefing start and quarterly agenda."
+        "attempted_on": "2026-12-04",
+        "status": "The current issuer filing repeats the Yuanta joint briefing start and Q3 agenda. Individual speaker slots are unpublished."
       },
       "presentations": [
         {
@@ -6912,10 +6932,10 @@
         }
       ],
       "confidence": "Original issuer exchange filing confirms the posting timestamp and published consolidated results.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Current exchange listing reconfirms the KGI date, time and link to the existing Q3 deck."
+        "attempted_on": "2026-12-04",
+        "status": "The current exchange notice repeats the KGI date, clock and previously checked Q3 slides."
       },
       "presentations": [
         {
@@ -7512,10 +7532,10 @@
       ],
       "source_timing": "Hong Kong Nov 16–17 at 08:15 HKT. The earlier-disclosed financial results to be discussed are identified by the issuer attachment titled Unimicron 2026 Q3 Earnings Conference. The Taipei disclosures list Nov 24 at 10:00 and Nov 25 at 14:00 Taiwan time. Both attach the Q3 earnings conference slides and specify a review of published financials. The December exchange calendar lists the Yuanta forum for Dec 2 at 13:30 Taipei. The issuer says it will review published financials and links its Q3 earnings materials. The issuer calendar lists Dec 7–10 Singapore and Hong Kong meetings, starting at 10:00 on Dec 7 local time. The agenda is a review of published financial and operating results and links Unimicron's 2026 Q3 earnings deck.",
       "notes": "The newly listed Q3 recaps are Mon Nov 23 at 6:00 p.m. PST and Tue Nov 24 at 10:00 p.m. PST. The separate Yuanta recap is Tue Dec 1 at 9:30 p.m. PST.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Current issuer calendar reconfirms the Nomura date range and repeats the Q3 materials."
+        "attempted_on": "2026-12-04",
+        "status": "The issuer filing repeats the Nomura date range and links the previously checked Q3 presentation."
       }
     },
     {
@@ -8230,10 +8250,10 @@
         }
       ],
       "confidence": "Issuer-filed event time and explicit quarterly-results agenda.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Current exchange listing reconfirms the KGI date and time and explicitly names the Q3 financial report."
+        "attempted_on": "2026-12-04",
+        "status": "The issuer filing repeats the KGI date and clock and explicitly identifies the Q3 financial report."
       },
       "presentations": [
         {
@@ -8419,10 +8439,10 @@
         }
       ],
       "confidence": "Issuer announcement and webcast calendar",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Issuer release session and separately scheduled call verified. The release minute is unpublished."
+        "attempted_on": "2026-12-04",
+        "status": "Rechecked the issuer’s Dec 9 release session and 2:00 p.m. Pacific conference call."
       }
     },
     {
@@ -8455,11 +8475,54 @@
       ],
       "confidence": "Issuer announcement and webcast calendar",
       "notes": "Ciena gives a Dec 10 Eastern before-open release window. Its possible Pacific dates are Dec 9–10 PST, starting at 9:00 p.m. on Dec 9 and ending before 6:30 a.m. on Dec 10. Those are timing bounds. The exact release minute is unpublished. Its 5:30 a.m. PST call is on Dec 10.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Issuer release session and separately scheduled call verified. The release minute is unpublished."
+        "attempted_on": "2026-12-04",
+        "status": "Rechecked the issuer release notice and call page. The Dec 10 U.S. premarket release has no posted minute. The call remains 8:30 a.m. Eastern."
       }
+    },
+    {
+      "id": "2313-2026Q3-nomura-recap",
+      "company": "Compeq Manufacturing",
+      "ticker": "2313",
+      "region": "Taiwan",
+      "watchlists": [
+        "Taiwan AI"
+      ],
+      "release": {
+        "note": "Q3 results were previously released. Original publication clock unpublished here."
+      },
+      "call": {
+        "at": "2026-12-07T09:00:00+08:00",
+        "type": "presentation",
+        "label": "Nomura Corporate Day Q3 results recap"
+      },
+      "source_timing": "Issuer filing lists Dec 7, 2026 at 09:00 at Nomura Singapore. The attached investor deck reviews Q3 revenue, gross margin and product mix.",
+      "sources": [
+        {
+          "label": "Issuer notice and attached slides in the Taiwan exchange conference calendar",
+          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        },
+        {
+          "label": "Compeq materials filed with the exchange",
+          "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=231320261127E001.pdf&functionName=t100sb02_1"
+        },
+        {
+          "label": "Full issuer notice reproduced by MoneyDJ",
+          "url": "https://moneydj.emega.com.tw/z/zf/zfz/zfz_103EFD23-9040-4478-A2FF-2D424D49A8CD.djhtm"
+        },
+        {
+          "label": "Issuer quarterly financial reports",
+          "url": "https://www.compeq.com.tw/accomplishments01_3.php?tid=3"
+        }
+      ],
+      "checked_on": "2026-12-04",
+      "confidence": "Issuer-filed presentation schedule and attached quarterly financial material",
+      "verification": {
+        "attempted_on": "2026-12-04",
+        "status": "Issuer notice confirms Singapore date and clock. Its exchange-linked slide deck covers Q3 revenue, gross margin and product mix."
+      },
+      "notes": "The issuer’s briefing is scheduled for Sun Dec 6 at 5:00 p.m. PST. The Q3 figures were previously reported."
     }
   ],
   "unresolved": [
@@ -8606,10 +8669,10 @@
           "url": "https://www.marketbeat.com/earnings/reports/2026-9-10-oracle-co-stock/"
         }
       ],
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "The company-stated December 14 target remains the strongest evidence. Browsable issuer news and financial pages show no new Q2 scheduling notice. The direct FAQ response remained blocked."
+        "attempted_on": "2026-12-04",
+        "status": "The indexed issuer FAQ and September earnings call identify Dec 14. The direct FAQ returned HTTP 403 in the local client and the browsable live page does not expose the answer. No dedicated Q2 notice or call time was independently verified."
       },
       "schedule_history": [
         {
@@ -8645,10 +8708,10 @@
           "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BD7E809B1-E789-4FF9-A817-33F57B2A9D07%7D"
         }
       ],
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "The exchange notice still lists the joint investor briefing without an issuer-specific Q3 agenda or individual speaking slot."
+        "attempted_on": "2026-12-04",
+        "status": "The current exchange notice reconfirms the Dec 8 local joint event. The issuer’s quarterly agenda and individual speaking slot are unpublished."
       }
     },
     {
@@ -8702,14 +8765,14 @@
           "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
         }
       ],
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Date and local start verified for the operating update. Quarterly-results scope unverified."
+        "attempted_on": "2026-12-04",
+        "status": "The current exchange notice reconfirms the Dec 10 local investor briefing time. No quarterly-results agenda or presentation materials were available."
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 3. Membership matched Dec 2 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, for 239 entries before issuer deduplication). Screening included 17 global calendar pages for Dec 3–10 local dates, U.S. calendars, JPX and TDnet, 31 Korean issuer filing indexes plus the date-filtered Korea Exchange schedule, and Taiwan exchange disclosures and company materials. JPX workbook downloads recovered. The supplemental Korean daily feed returned HTTP 403. Several direct company and exchange requests returned HTTP 403, TLS errors or timeouts. Alternate issuer pages and prior source-checked entries were used where available. Unresolved quarterly agendas and slot times are identified in the notes.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 4. Membership matched Dec 3 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, for 239 entries before issuer deduplication). The screening covered Dec 4–11 source-local dates, including the Pacific boundary. U.S. and global calendars, Japanese exchange and broker calendars, Korea Exchange and 31 issuer filing indexes, and Taiwan exchange disclosures were checked. The supplemental Korean daily feed and some direct requests returned HTTP 403. Available issuer and exchange pages were used for verification. Unpublished agenda details, venue time zones and times remain identified in the notes.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9186,36 +9249,44 @@
     {
       "date": "2026-12-03",
       "note": "Macronix’s Q3 recap at the CTBC forum falls Thu Dec 3 at 5:30 p.m. PST. Newly available materials verify Ta Liang’s Q3 recap was scheduled for Wed Dec 2 at 5:30 p.m. PST. That entry is archived."
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Added Samsung Electronics’ issuer-listed Dec 2–4 Q3 overseas roadshow. With no venue, time zone or appointment clocks published, the possible Pacific interval is Dec 1–5 PST, including Dec 4."
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Added Compeq’s issuer-filed Nomura Q3 results recap for Sun Dec 6 at 5:00 p.m. PST. The attached deck includes Q3 revenue and gross margin."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-03",
-      "status": "All 74 entries screened using global and U.S. earnings calendars. Issuer announcements establish Broadcom and Ciena dates and call times. Ciena crosses the window boundary on a session-only Eastern release. Oracle's Dec 14 company-stated target remains separate from confirmed results. Several direct sources returned HTTP 403, with issuer press releases or alternate calendar pages accessible in the browser."
+      "screened_on": "2026-12-04",
+      "status": "Screened all 74 listings with U.S. and global calendars. Broadcom and Ciena reconfirmed against issuer notices. Oracle’s company-stated Dec 14 date remains in tentative notes pending a dedicated Q2 announcement. Some direct requests returned HTTP 403. Available issuer pages and alternate calendars were checked."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-03",
-      "status": "All 31 entries screened using issuer filing indexes, Korea Exchange and IRGO. The Dec 3 Hanmi Semiconductor filing describes a strategy roadshow. No in-window quarterly event was verified. The supplemental DART-derived daily pages returned HTTP 403."
+      "screened_on": "2026-12-04",
+      "status": "Screened all 31 listings with issuer filing indexes, Korea Exchange, IRGO and company event pages. Samsung’s Q3 roadshow has an overlapping possible Pacific date range. The supplemental DART-derived daily pages returned HTTP 403. The available official issuer indexes and exchange calendar were checked."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-03",
-      "status": "All 67 entries screened using current JPX workbooks, TDnet and Japanese calendars, including the Dec 10 local boundary. The previously unavailable JPX workbook downloads succeeded. No in-window quarterly event was verified."
+      "screened_on": "2026-12-04",
+      "status": "Screened all 67 listings with the Dec 4 JPX workbooks, TDnet and Japanese broker calendars through the Dec 11 local boundary. No in-window quarterly event was verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-03",
-      "status": "All 57 entries screened using Taiwan exchange disclosures and available company materials. Macronix added and Ta Liang's earlier Q3 presentation archived. The publicly accessible UBS agenda did not confirm the mirrored individual TSMC slot. Some direct source requests were blocked or timed out."
+      "screened_on": "2026-12-04",
+      "status": "Screened all 57 listings with Taiwan exchange conference and disclosure feeds and company materials. New Compeq disclosure and quarterly slides verified. Some prospective briefings lack issuer materials confirming quarterly content or individual speaking slots."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-03",
-      "status": "All 10 entries screened using global and issuer calendars. Direct ASML requests returned HTTP 403 and a browsable issuer calendar was available. No in-window quarterly event was verified."
+      "screened_on": "2026-12-04",
+      "status": "Screened all 10 listings with global and issuer calendars. Several ASML URLs returned HTTP 403 in the local client. An alternate browsable ASML investor calendar was available. No in-window quarterly event was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-03",
-  "window_end": "2026-12-09"
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-10"
 }
