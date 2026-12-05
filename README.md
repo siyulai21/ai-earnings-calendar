@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Fri, Dec 04, 2026–Thu, Dec 10, 2026 · Verified: 2026-12-04 10:46 AM PST**
+**Next 7 days: Sat, Dec 05, 2026–Fri, Dec 11, 2026 · Verified: 2026-12-05 09:01 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Fri, Dec 04, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Sat, Dec 05, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -86,9 +86,9 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-- **Fiber Optic Communications (3363, Taiwan):** Issuer calendar confirms the Dec 10 Taiwan-local start of a SinoPac Securities operating update. A quarterly results agenda or presentation has not been verified. **Wed, Dec 09, 2026 · 10:30 pm PST.** [Issuer notice in the exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
+- **Fiber Optic Communications (3363, Taiwan):** Issuer calendar confirms the Dec 10 Taiwan-local start of a SinoPac Securities operating update. A quarterly results agenda or presentation has not been verified. **Wed, Dec 09, 2026 · 10:30 pm PST.** [Issuer notice in the exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Full issuer disclosure reproduced by Capital Securities](https://stock.capital.com.tw/z/zf/zufz_8D2A56A3-B00F-4D73-B569-73DC46287EF9_E.djhtm)
 
-All five selected IBKR watchlists refreshed Dec 4. Membership matched Dec 3 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, for 239 entries before issuer deduplication). The screening covered Dec 4–11 source-local dates, including the Pacific boundary. U.S. and global calendars, Japanese exchange and broker calendars, Korea Exchange and 31 issuer filing indexes, and Taiwan exchange disclosures were checked. The supplemental Korean daily feed and some direct requests returned HTTP 403. Available issuer and exchange pages were used for verification. Unpublished agenda details, venue time zones and times remain identified in the notes.
+All five selected IBKR watchlists refreshed Dec 5. Membership matched Dec 4 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, for 239 entries before issuer deduplication). Screening covered Dec 5–12 source-local dates, including dates that can shift across the Pacific boundary. Global calendars, current JPX schedules, Korean exchange and issuer filings, and Taiwan exchange disclosures were checked. The supplemental Korean daily feed and some direct issuer requests continued to return HTTP 403. Available issuer and exchange pages were used to verify schedules. Unpublished venue, agenda and timing details remain identified in the notes.
 
 ## Schedule changes
 
