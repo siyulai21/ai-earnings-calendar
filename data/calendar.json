@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-09 09:00 AM PST",
+  "updated_at_pacific": "2026-12-11 10:29 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -3505,7 +3505,7 @@
         "at": "2026-11-06T17:00:00+08:00",
         "type": "presentation"
       },
-      "source_timing": "Exchange-affiliated issuer disclosure: Nov 6, 2026 at 17:00 Taipei, Macquarie-hosted online 3Q26 financial-results presentation. The Nov 27 Fubon forum is listed for 13:30 Taipei. The attached issuer slides are its 2026 Q3 financial-results deck. The issuer notice for Dec 2 lists 14:00 Taipei and links the same Q3 2026 financial-results slides as its November results briefing.",
+      "source_timing": "Exchange-affiliated issuer disclosure: Nov 6, 2026 at 17:00 Taipei, Macquarie-hosted online 3Q26 financial-results presentation. The Nov 27 Fubon forum is listed for 13:30 Taipei. The attached issuer slides are its 2026 Q3 financial-results deck. The issuer notice for Dec 2 lists 14:00 Taipei and links the same Q3 2026 financial-results slides as its November results briefing. The Dec 15 disclosure gives 13:30 Taipei and links the issuer’s 2026 Q3 financial-results presentation.",
       "sources": [
         {
           "label": "Issuer conference disclosure; November filter",
@@ -3518,14 +3518,18 @@
         {
           "label": "Issuer notice in the Taiwan exchange conference calendar",
           "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        },
+        {
+          "label": "Exchange-filed Q3 slides linked from the Dec 15 notice",
+          "url": "https://mopsov.twse.com.tw/nas/STR/829920261106E001.pdf"
         }
       ],
-      "notes": "The previous Nov 6 presentation is historical. The Fubon Q3 recap is Thu Nov 26 at 9:30 p.m. PST.",
-      "checked_on": "2026-12-01",
+      "notes": "The Dec 15 issuer filing links Phison’s previously released Q3 results deck. The forum recap is scheduled for Mon Dec 14 at 9:30 p.m. PST.",
+      "checked_on": "2026-12-11",
       "confidence": "Company/exchange-published dated schedule; unpublished release minutes remain explicit",
       "verification": {
-        "attempted_on": "2026-12-01",
-        "status": "Taiwan exchange calendar reconfirms date, time and link to the previously verified Q3 deck."
+        "attempted_on": "2026-12-11",
+        "status": "The Dec 15 exchange notice reconfirms the 13:30 Taipei slot and links the issuer’s Q3 financial slides."
       },
       "presentations": [
         {
@@ -3537,6 +3541,12 @@
           "type": "presentation",
           "label": "President Securities forum Q3 results recap",
           "at": "2026-12-02T14:00:00+08:00"
+        },
+        {
+          "type": "presentation",
+          "label": "Mega / SinoPac Securities Q3 results recap",
+          "at": "2026-12-15T13:30:00+08:00",
+          "source_timing": "The Dec 15 disclosure gives 13:30 Taipei and links the issuer’s 2026 Q3 financial-results presentation."
         }
       ]
     },
@@ -7390,6 +7400,10 @@
         {
           "label": "Full Dec 7 issuer disclosure for the Nomura meetings",
           "url": "https://moneydj.emega.com.tw/z/zf/zfz/zfz_D4D1382B-07FB-4C0E-8F59-DDF17E9B747B.djhtm"
+        },
+        {
+          "label": "Exchange-filed Q3 slides linked from the Dec 15 notice",
+          "url": "https://mopsov.twse.com.tw/nas/STR/621320261117E001.pdf"
         }
       ],
       "confidence": "Issuer-disclosed event dates and exchange-linked Q3 results materials.",
@@ -7428,14 +7442,20 @@
           "opening_at": "2026-12-09T09:00:00+08:00",
           "note": "Listed opening Tue Dec 8 at 5:00 p.m. PST. Individual meeting times and the closing hour are unpublished.",
           "source_timing": "Exchange filing lists Dec 9–10 in Hong Kong at 09:00 local. The attached slides have a dedicated Q3 results section."
+        },
+        {
+          "type": "presentation",
+          "label": "Mega Securities Q3 results recap",
+          "at": "2026-12-15T14:50:00+08:00",
+          "source_timing": "The Dec 15 disclosure gives 14:50 Taipei and links the issuer’s Q3 investor presentation, which includes the Q3 financial statements."
         }
       ],
-      "source_timing": "The issuer lists Nov 19 13:50, Nov 20 11:00, Nov 23 13:00 and Nov 24 15:30 local Taiwan time. Each disclosure links the 2026 Third Quarter Investor Presentation. The Dec 3 issuer notice lists 09:00 Singapore time and links the Q3 investor presentation for its review of previously released performance.",
+      "source_timing": "The issuer lists Nov 19 13:50, Nov 20 11:00, Nov 23 13:00 and Nov 24 15:30 local Taiwan time. Each disclosure links the 2026 Third Quarter Investor Presentation. The Dec 3 issuer notice lists 09:00 Singapore time and links the Q3 investor presentation for its review of previously released performance. The Dec 15 disclosure gives 14:50 Taipei and links the issuer’s Q3 investor presentation, which includes the Q3 financial statements.",
       "notes": "These conference sessions reference previously released Q3 results. The dates and clocks are the issuer’s listed event times. Multi-day listings leave individual appointments unpublished.",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "verification": {
-        "attempted_on": "2026-12-09",
-        "status": "The issuer exchange listing reconfirms the Hong Kong meeting dates. Individual slots are unpublished."
+        "attempted_on": "2026-12-11",
+        "status": "The Dec 15 exchange notice reconfirms the 14:50 Taipei slot and links the issuer’s Q3 financial slides."
       }
     },
     {
@@ -8577,15 +8597,13 @@
         "US AI"
       ],
       "release": {
-        "date": "2026-12-09",
-        "session": "after_close",
-        "exchange_timezone": "America/New_York"
+        "at": "2026-12-09T16:15:00-05:00"
       },
       "call": {
         "at": "2026-12-09T14:00:00-08:00",
         "type": "call"
       },
-      "source_timing": "Broadcom's Nov 9 announcement schedules Q4 and FY2026 results after the U.S. trading session closes on Dec 9, 2026. The separate call begins at 14:00 Pacific, equivalent to 17:00 EST.",
+      "source_timing": "Broadcom's Nov 9 announcement schedules Q4 and FY2026 results after the U.S. trading session closes on Dec 9, 2026. The separate call begins at 14:00 Pacific, equivalent to 17:00 EST. PR Newswire timestamps the issuer’s results release at 16:15 EST Dec 9, or 13:15 PST. The separately scheduled webcast was 14:00 PST.",
       "sources": [
         {
           "label": "Issuer results scheduling announcement",
@@ -8598,14 +8616,30 @@
         {
           "label": "Issuer webcast schedule",
           "url": "https://investors.broadcom.com/investor-center/company-information/investor-overview"
+        },
+        {
+          "label": "Broadcom results release via PR Newswire, with timestamp",
+          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
         }
       ],
-      "confidence": "Issuer announcement and webcast calendar",
-      "checked_on": "2026-12-09",
+      "confidence": "Issuer results release with PR Newswire timestamp and issuer webcast",
+      "checked_on": "2026-12-10",
       "verification": {
-        "attempted_on": "2026-12-09",
-        "status": "The official announcement and investor webcast listing reconfirm the Dec 9 after-close release and separate 2:00 p.m. PST earnings call."
-      }
+        "attempted_on": "2026-12-10",
+        "status": "PR Newswire timestamps the issuer’s results release at 16:15 EST Dec 9, or 13:15 PST. The separately scheduled webcast was 14:00 PST."
+      },
+      "schedule_history": [
+        {
+          "recorded_on": "2026-12-10",
+          "release": {
+            "date": "2026-12-09",
+            "session": "after_close",
+            "exchange_timezone": "America/New_York"
+          },
+          "source_timing": "Broadcom's Nov 9 announcement schedules Q4 and FY2026 results after the U.S. trading session closes on Dec 9, 2026. The separate call begins at 14:00 Pacific, equivalent to 17:00 EST.",
+          "note": "Preserved the previously announced release session when the actual distribution timestamp became available."
+        }
+      ]
     },
     {
       "id": "CIEN-2026Q4-rolling",
@@ -8616,15 +8650,13 @@
         "US AI"
       ],
       "release": {
-        "date": "2026-12-10",
-        "session": "before_open",
-        "exchange_timezone": "America/New_York"
+        "at": "2026-12-10T07:00:00-05:00"
       },
       "call": {
         "at": "2026-12-10T08:30:00-05:00",
         "type": "call"
       },
-      "source_timing": "Ciena's Nov 12 announcement schedules fiscal fourth-quarter and year-end 2026 results for Dec 10 before U.S. market open. The issuer calendar separately lists the Q4 webcast at 08:30 EST Dec 10.",
+      "source_timing": "Ciena's Nov 12 announcement schedules fiscal fourth-quarter and year-end 2026 results for Dec 10 before U.S. market open. The issuer calendar separately lists the Q4 webcast at 08:30 EST Dec 10. Business Wire syndication timestamps the issued results release at 07:00 EST Dec 10. The issuer published the separate 08:30 EST webcast.",
       "sources": [
         {
           "label": "Issuer release date and webcast announcement",
@@ -8633,15 +8665,35 @@
         {
           "label": "Issuer results webcast",
           "url": "https://investor.ciena.com/events-and-presentations/event-details/2026/Ciena-Fiscal-Q4-2026-and-Year-End-Financial-Results-Call/default.aspx"
+        },
+        {
+          "label": "Ciena results release via Business Wire, with timestamp",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
+        },
+        {
+          "label": "Issuer’s published results",
+          "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx"
         }
       ],
-      "confidence": "Issuer announcement and webcast calendar",
-      "notes": "Ciena gives a Dec 10 Eastern before-open release window. Its possible Pacific dates are Dec 9–10 PST, starting at 9:00 p.m. on Dec 9 and ending before 6:30 a.m. on Dec 10. Those are timing bounds. The exact release minute is unpublished. Its 5:30 a.m. PST call is on Dec 10.",
-      "checked_on": "2026-12-09",
+      "confidence": "Issuer results and webcast, with timestamp on Business Wire syndication",
+      "notes": "Ciena’s release was distributed at 4:00 a.m. PST on Dec 10. The separate earnings call was scheduled for 5:30 a.m. PST.",
+      "checked_on": "2026-12-10",
       "verification": {
-        "attempted_on": "2026-12-09",
-        "status": "The issuer reconfirms the Dec 10 U.S. premarket release and separate 8:30 a.m. Eastern call. The exact release minute remains unpublished."
-      }
+        "attempted_on": "2026-12-10",
+        "status": "Business Wire syndication timestamps the issued results release at 07:00 EST Dec 10. The issuer published the separate 08:30 EST webcast."
+      },
+      "schedule_history": [
+        {
+          "recorded_on": "2026-12-10",
+          "release": {
+            "date": "2026-12-10",
+            "session": "before_open",
+            "exchange_timezone": "America/New_York"
+          },
+          "source_timing": "Ciena's Nov 12 announcement schedules fiscal fourth-quarter and year-end 2026 results for Dec 10 before U.S. market open. The issuer calendar separately lists the Q4 webcast at 08:30 EST Dec 10.",
+          "note": "Preserved the previously announced release session when the actual distribution timestamp became available."
+        }
+      ]
     },
     {
       "id": "2313-2026Q3-nomura-recap",
@@ -8730,11 +8782,11 @@
           "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
         }
       ],
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-11",
       "confidence": "Issuer-confirmed release session and separate call time",
       "verification": {
-        "attempted_on": "2026-12-09",
-        "status": "The company announcement and webcast page reconfirm the Dec 14 after-close release and 4:00 p.m. Central webcast."
+        "attempted_on": "2026-12-11",
+        "status": "Oracle’s issuer notice and webcast still list Dec 14 after the U.S. close and a separate 4:00 p.m. Central webcast."
       },
       "notes": "Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.",
       "schedule_history": [
@@ -8879,6 +8931,111 @@
         "attempted_on": "2026-12-09",
         "status": "The issuer conference listing confirms the same clock. The newly published presentation explicitly identifies Q3 results, resolving the prior agenda uncertainty."
       }
+    },
+    {
+      "id": "1802-2026Q3-fubon-recap",
+      "ticker": "1802",
+      "company": "Taiwan Glass",
+      "region": "Taiwan",
+      "watchlists": [
+        "Taiwan AI"
+      ],
+      "release": {
+        "note": "Separate results release timing unpublished here"
+      },
+      "call": {
+        "type": "presentation",
+        "label": "Fubon investor briefing with nine-month results recap",
+        "at": "2026-12-10T14:00:00+08:00"
+      },
+      "source_timing": "The Taiwan exchange disclosure lists Dec 10 at 14:00 Taipei. The subsequently posted issuer slides review 2026 year-to-date financial performance through the third quarter.",
+      "sources": [
+        {
+          "label": "Issuer time in Taiwan exchange conference calendar",
+          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        },
+        {
+          "label": "Issuer investor presentation with nine-month results",
+          "url": "https://mopsov.twse.com.tw/nas/STR/180220261210M001.pptx"
+        }
+      ],
+      "confidence": "Issuer exchange notice and presentation",
+      "checked_on": "2026-12-10",
+      "notes": "The previously unpublished slides confirm a nine-month results recap. The briefing time was Wed Dec 9 at 10:00 p.m. PST."
+    },
+    {
+      "id": "MU-FY27Q1-rolling",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "region": "United States",
+      "watchlists": [
+        "US AI"
+      ],
+      "release": {
+        "possible_pacific_dates": [
+          "2026-12-16",
+          "2026-12-17"
+        ],
+        "note": "Possible Wed, Dec 16 through Thu, Dec 17, 2026 PST. Issuer gives Dec 17 for results without a release clock or timezone"
+      },
+      "call": {
+        "type": "call",
+        "at": "2026-12-17T14:30:00-07:00"
+      },
+      "source_timing": "The Nov 19 issuer announcement gives Dec 17, 2026 as the results date. It identifies 2:30 p.m. Mountain time for the earnings call only.",
+      "sources": [
+        {
+          "label": "Issuer results date and earnings call announcement",
+          "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7"
+        }
+      ],
+      "confidence": "Issuer-confirmed results date and separate call time",
+      "checked_on": "2026-12-11",
+      "notes": "Micron’s dated release range is Wed Dec 16 through Thu Dec 17 PST. Calendar estimates place the release after the Dec 17 close. Micron’s announcement gives no release session or clock. The separate Dec 17 call begins at 1:30 p.m. PST.",
+      "verification": {
+        "attempted_on": "2026-12-11",
+        "status": "Micron’s issuer announcement reconfirms Dec 17 and the separate 2:30 p.m. Mountain call. It gives no results release time, timezone or trading session."
+      }
+    },
+    {
+      "id": "6451-2026Q3-results-webcast",
+      "ticker": "6451",
+      "company": "ShunSin Technology Holdings",
+      "region": "Taiwan",
+      "watchlists": [
+        "Taiwan AI"
+      ],
+      "release": {
+        "note": "Separate earnings release timing unpublished here"
+      },
+      "call": {
+        "at": "2026-12-11T16:00:00+08:00",
+        "type": "presentation",
+        "label": "Q3 investor webcast and Q&A",
+        "source_timing": "December 11, 2026 at 16:00 Taiwan time as listed by the issuer and exchange."
+      },
+      "source_timing": "The issuer labels this a Q3 results webcast with investor questions on Dec 11 at 4:00 p.m. The exchange lists the same time in Taiwan. The attached issuer slides document financial performance through Q3.",
+      "confidence": "Issuer announcement, exchange conference notice and issuer slides",
+      "notes": "The webcast was scheduled for midnight PST at the start of Fri Dec 11. A separate release time is unpublished here.",
+      "sources": [
+        {
+          "label": "ShunSin Q3 webcast announcement",
+          "url": "https://www.shunsintech.com/ENews/2026-12-11.html"
+        },
+        {
+          "label": "Taiwan exchange conference schedule",
+          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        },
+        {
+          "label": "Exchange-filed ShunSin Q3 webcast slides",
+          "url": "https://mopsov.twse.com.tw/nas/STR/645120261211E002.pdf"
+        }
+      ],
+      "checked_on": "2026-12-11",
+      "verification": {
+        "attempted_on": "2026-12-11",
+        "status": "Issuer notice and newly posted exchange slides establish Q3 results content. The schedule gives 16:00 Taipei, equal to midnight PST at the start of Dec 11."
+      }
     }
   ],
   "unresolved": [
@@ -9022,7 +9179,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 9. Membership matched Dec 8 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, for 239 entries before issuer deduplication). Screening covered Dec 9–16 source-local dates and checked Taiwanese overnight boundaries. Global and domestic calendars, current JPX schedules, Korean exchange and issuer filings, and Taiwan exchange disclosures were used. The supplemental Korean daily feed and some direct issuer requests returned HTTP 403. Primary sources and available alternatives were used where accessible. The Taiwan Glass and ShunSin investor notices do not establish quarterly content. Unpublished individual appointments are identified in the notes.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 11. Membership matched Dec 10 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review covered local Dec 18 for Pacific boundary events. Global calendars, Japan Exchange Group and Korean exchange schedules, and Taiwan exchange disclosures were checked. Supplemental Korean access and some direct issuer requests returned HTTP 403, and one Taiwanese issuer request timed out. Accessible issuer announcements and exchange filings supported the current rows.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9535,36 +9692,52 @@
     {
       "date": "2026-12-09",
       "note": "New Taiwan exchange slides confirm Nan Ya Plastics and Fiber Optic Communications Q3 recaps for Wed Dec 9 at 10:30 p.m. PST, and Elite Material at 11:00 p.m. PST. FOCI’s previously tentative quarterly agenda is resolved."
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Ciena’s Business Wire release resolves the premarket range to Thu Dec 10 at 4:00 a.m. PST. Its separate call remains 5:30 a.m. PST. Broadcom’s historical PR Newswire release is now confirmed for Wed Dec 9 at 1:15 p.m. PST."
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Taiwan exchange notices and Q3 slides confirm Phison’s recap on Mon Dec 14 at 9:30 p.m. PST and ITEQ’s recap at 10:50 p.m. PST. Taiwan Glass’s newly filed slides establish a nine-month recap from Wed Dec 9 at 10:00 p.m. PST, retained in history."
+    },
+    {
+      "date": "2026-12-10",
+      "note": "Micron’s issuer notice confirms its Dec 17 results date and a separate Thu Dec 17 call at 1:30 p.m. PST. The release retains its possible Dec 16–17 Pacific range because the issuer did not publish a release session or timezone."
+    },
+    {
+      "date": "2026-12-11",
+      "note": "ShunSin’s issuer announcement and newly posted exchange slides confirm that the Dec 11 local investor webcast covered Q3 financial results. The scheduled time was Fri Dec 11 at midnight PST. A separate release time is unpublished."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-09",
-      "status": "All 74 entries screened with U.S. and global calendars. Broadcom, Ciena and Oracle reconfirmed from issuer schedules. Ciena’s release session crosses a Pacific date boundary. Some direct requests returned HTTP 403 and were supplemented by browser-accessible issuer notices."
+      "screened_on": "2026-12-11",
+      "status": "All 74 entries screened with global and U.S. calendars through Dec 18 local dates. Oracle and Micron were reconfirmed from issuer schedules. Micron’s release session remains issuer-unverified."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-09",
-      "status": "All 31 entries screened with Korea Exchange, IRGO and issuer filing indexes. No qualifying event was verified. The supplemental DART-derived daily feed returned HTTP 403."
+      "screened_on": "2026-12-11",
+      "status": "All 31 entries screened with both pages of the Korea Exchange schedule, IRGO and issuer-related filing indexes. No qualifying schedule was verified. The supplementary DART-derived feed returned HTTP 403."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-09",
-      "status": "All 67 entries screened against current JPX workbooks, TDnet and Japanese broker calendars through the Dec 16 local boundary. No qualifying event was verified."
+      "screened_on": "2026-12-11",
+      "status": "All 67 entries screened with the currently posted JPX workbooks, TDnet and Japanese calendars through Dec 18 local dates. No qualifying schedule was verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-09",
-      "status": "All 57 entries screened with exchange conference and material disclosures through Dec 16 local dates. Nan Ya Plastics, Elite Material and FOCI results recaps verified against issuer slides. Taiwan Glass and ShunSin operating briefings lack a verified quarterly agenda. Hong Kong individual meeting slots are unpublished."
+      "screened_on": "2026-12-11",
+      "status": "All 57 entries screened with the exchange conference calendar and material disclosures through Dec 18 local dates. Newly posted issuer materials confirm ShunSin’s Q3 webcast. Phison and ITEQ’s Dec 15 local times and Q3 agendas were reconfirmed. A supplemental individual issuer page timed out."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-09",
-      "status": "All 10 entries screened using global and issuer calendars. A browser-accessible ASML investor site supplemented blocked direct requests. No qualifying in-window event was verified."
+      "screened_on": "2026-12-11",
+      "status": "All 10 entries screened with global and issuer calendars. Some direct issuer requests returned HTTP 403. Available exchange and browser-accessible issuer materials were used. No qualifying schedule was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-09",
-  "window_end": "2026-12-15"
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-17"
 }
