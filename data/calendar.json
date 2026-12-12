@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-11 10:29 AM PST",
+  "updated_at_pacific": "2026-12-12 09:00 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -3525,11 +3525,11 @@
         }
       ],
       "notes": "The Dec 15 issuer filing links Phison’s previously released Q3 results deck. The forum recap is scheduled for Mon Dec 14 at 9:30 p.m. PST.",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "confidence": "Company/exchange-published dated schedule; unpublished release minutes remain explicit",
       "verification": {
-        "attempted_on": "2026-12-11",
-        "status": "The Dec 15 exchange notice reconfirms the 13:30 Taipei slot and links the issuer’s Q3 financial slides."
+        "attempted_on": "2026-12-12",
+        "status": "The exchange conference calendar and linked quarterly slides reconfirm the Dec 15 13:30 Taipei Q3 results review."
       },
       "presentations": [
         {
@@ -7452,10 +7452,10 @@
       ],
       "source_timing": "The issuer lists Nov 19 13:50, Nov 20 11:00, Nov 23 13:00 and Nov 24 15:30 local Taiwan time. Each disclosure links the 2026 Third Quarter Investor Presentation. The Dec 3 issuer notice lists 09:00 Singapore time and links the Q3 investor presentation for its review of previously released performance. The Dec 15 disclosure gives 14:50 Taipei and links the issuer’s Q3 investor presentation, which includes the Q3 financial statements.",
       "notes": "These conference sessions reference previously released Q3 results. The dates and clocks are the issuer’s listed event times. Multi-day listings leave individual appointments unpublished.",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "verification": {
-        "attempted_on": "2026-12-11",
-        "status": "The Dec 15 exchange notice reconfirms the 14:50 Taipei slot and links the issuer’s Q3 financial slides."
+        "attempted_on": "2026-12-12",
+        "status": "The exchange conference calendar and linked quarterly slides reconfirm the Dec 15 14:50 Taipei Q3 results review."
       }
     },
     {
@@ -8782,11 +8782,11 @@
           "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
         }
       ],
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "confidence": "Issuer-confirmed release session and separate call time",
       "verification": {
-        "attempted_on": "2026-12-11",
-        "status": "Oracle’s issuer notice and webcast still list Dec 14 after the U.S. close and a separate 4:00 p.m. Central webcast."
+        "attempted_on": "2026-12-12",
+        "status": "Issuer release and event pages reconfirm Dec 14 after the U.S. market close and a separate 4:00 p.m. Central webcast."
       },
       "notes": "Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.",
       "schedule_history": [
@@ -8990,11 +8990,11 @@
         }
       ],
       "confidence": "Issuer-confirmed results date and separate call time",
-      "checked_on": "2026-12-11",
+      "checked_on": "2026-12-12",
       "notes": "Micron’s dated release range is Wed Dec 16 through Thu Dec 17 PST. Calendar estimates place the release after the Dec 17 close. Micron’s announcement gives no release session or clock. The separate Dec 17 call begins at 1:30 p.m. PST.",
       "verification": {
-        "attempted_on": "2026-12-11",
-        "status": "Micron’s issuer announcement reconfirms Dec 17 and the separate 2:30 p.m. Mountain call. It gives no results release time, timezone or trading session."
+        "attempted_on": "2026-12-12",
+        "status": "Issuer notice reconfirms Dec 17 results and the separate 2:30 p.m. Mountain call. No release clock, session or timezone was stated."
       }
     },
     {
@@ -9179,7 +9179,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 11. Membership matched Dec 10 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review covered local Dec 18 for Pacific boundary events. Global calendars, Japan Exchange Group and Korean exchange schedules, and Taiwan exchange disclosures were checked. Supplemental Korean access and some direct issuer requests returned HTTP 403, and one Taiwanese issuer request timed out. Accessible issuer announcements and exchange filings supported the current rows.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 12. Membership matched Dec 11 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 19 local time for events crossing into the Pacific window. Issuer notices and available exchange schedules supported the current rows. A supplemental Korean feed and some direct issuer requests returned HTTP 403. Japan’s future Dec 19 TDnet page was unavailable and was cross-checked against advance schedules.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9713,31 +9713,31 @@
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-11",
-      "status": "All 74 entries screened with global and U.S. calendars through Dec 18 local dates. Oracle and Micron were reconfirmed from issuer schedules. Micron’s release session remains issuer-unverified."
+      "screened_on": "2026-12-12",
+      "status": "All 74 entries screened with U.S. and global calendars through Dec 19. Oracle and Micron were reconfirmed with issuer announcements. Micron’s release session and clock remain unpublished by the issuer."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-11",
-      "status": "All 31 entries screened with both pages of the Korea Exchange schedule, IRGO and issuer-related filing indexes. No qualifying schedule was verified. The supplementary DART-derived feed returned HTTP 403."
+      "screened_on": "2026-12-12",
+      "status": "All 31 entries screened with both pages of the Korea Exchange schedule, IRGO and issuer filing indexes. No qualifying schedule was verified. The supplemental DART-derived daily feed returned HTTP 403."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-11",
-      "status": "All 67 entries screened with the currently posted JPX workbooks, TDnet and Japanese calendars through Dec 18 local dates. No qualifying schedule was verified."
+      "screened_on": "2026-12-12",
+      "status": "All 67 entries screened with currently posted JPX workbooks, TDnet and local schedules through Dec 19. No qualifying schedule was verified. The TDnet page for future Dec 19 was unavailable; advance schedules were used for that date."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-11",
-      "status": "All 57 entries screened with the exchange conference calendar and material disclosures through Dec 18 local dates. Newly posted issuer materials confirm ShunSin’s Q3 webcast. Phison and ITEQ’s Dec 15 local times and Q3 agendas were reconfirmed. A supplemental individual issuer page timed out."
+      "screened_on": "2026-12-12",
+      "status": "All 57 entries screened through Dec 19 against the exchange conference calendar and both exchanges’ material disclosures. ITEQ and Phison’s presentation schedules and their Q3 financial slides were reconfirmed."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-11",
-      "status": "All 10 entries screened with global and issuer calendars. Some direct issuer requests returned HTTP 403. Available exchange and browser-accessible issuer materials were used. No qualifying schedule was verified."
+      "screened_on": "2026-12-12",
+      "status": "All 10 entries screened against global and issuer calendars through Dec 19. Browser-accessible issuer materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-17"
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18"
 }

@@ -1,7 +1,7 @@
 """Boundary checks for the rolling Pacific calendar; no network access."""
 import unittest
 from datetime import date, datetime, timedelta
-from render_calendar import PACIFIC, day_marker, exact, interval, overlaps, rolling_window, table, timing
+from render_calendar import PACIFIC, day_marker, exact, interval, overlaps, render, rolling_window, table, timing
 
 
 class RollingCalendarTests(unittest.TestCase):
@@ -100,6 +100,28 @@ class RollingCalendarTests(unittest.TestCase):
         self.assertNotIn('TODAY', analyst)
         self.assertIn('🟢 **TODAY**', press)
         self.assertIn('Tue, Nov 10, 2026 · 11:00 pm PST', press)
+
+    def test_current_row_hides_past_components_but_keeps_overlapping_dates(self):
+        event = {
+            'company': 'Example', 'ticker': 'EX', 'sources': [],
+            'region': 'United States',
+            'release': {'at': '2026-12-11T21:30:00-08:00'},
+            'call': {'at': '2026-12-18T08:00:00-08:00'},
+            'presentations': [
+                {'label': 'Past recap', 'at': '2026-12-11T23:59:00-08:00'},
+                {'label': 'Date-only presentation', 'local_date': '2026-12-12',
+                 'timezone': 'Asia/Taipei'},
+            ],
+        }
+        data = {'window_start': '2026-12-12', 'window_end': '2026-12-18',
+                'updated_at_pacific': '2026-12-12', 'events': [event],
+                'unresolved': [], 'coverage_note': '', 'changes': []}
+        row = next(line for line in render(data).splitlines() if ' | EX | ' in line)
+        self.assertIn('Release scheduled before this window', row)
+        self.assertIn('Fri, Dec 18, 2026 · 8:00 am PST', row)
+        self.assertIn('🟡 **POSSIBLY TODAY** — Date-only presentation', row)
+        self.assertNotIn('Past recap', row)
+        self.assertIn('Past recap', table([event]))
 
     def test_date_only_multi_day_presentation_keeps_last_local_day(self):
         item = {'local_date': '2026-11-12', 'local_end_date': '2026-11-13',

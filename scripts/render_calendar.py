@@ -147,6 +147,24 @@ def day_marker(item, today):
         return '🟢 **TODAY**'
     return '🟡 **POSSIBLY TODAY**'
 
+def without_past_components(event, window_start):
+    lower = datetime.combine(window_start, time.min, PACIFIC)
+
+    def was_scheduled_before_window(item):
+        span = interval(item)
+        return span is not None and span[1] <= lower
+
+    release = event.get('release', {})
+    call = event.get('call', {})
+    if was_scheduled_before_window(release):
+        release = {'note': 'Release scheduled before this window'}
+    if was_scheduled_before_window(call):
+        call = {'note': 'Call or presentation scheduled before this window'}
+    presentations = [item for item in event.get('presentations', [])
+                     if not was_scheduled_before_window(item)]
+    return {**event, 'release': release, 'call': call, 'presentations': presentations}
+
+
 def table(events, today=None):
     lines = ['| Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |',
              '|---|---|---|---|---|']
@@ -198,7 +216,8 @@ def render(data):
     for region in REGIONS:
         lines += [f'## {region}', '']
         regional = [e for e in in_week if e['region'] == region]
-        lines += [table(regional, today=start) if regional else 'No company-confirmed earnings event identified in this window; see unresolved dates below.', '']
+        current_rows = [without_past_components(e, start) for e in regional]
+        lines += [table(current_rows, today=start) if regional else 'No company-confirmed earnings event identified in this window; see unresolved dates below.', '']
         for e in regional:
             if len(e.get('watchlists', [])) > 1:
                 lines += [f'- **{e["ticker"]} source groups:** ' + ', '.join(e['watchlists']) + '. Shown once; multiple listings are deduplicated.', '']
