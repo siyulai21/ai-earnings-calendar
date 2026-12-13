@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Sat, Dec 12, 2026–Fri, Dec 18, 2026 · Verified: 2026-12-12 09:00 AM PST**
+**Next 7 days: Sun, Dec 13, 2026–Sat, Dec 19, 2026 · Verified: 2026-12-13 12:30 PM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Sat, Dec 12, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Sun, Dec 13, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -21,11 +21,11 @@ Results releases and earnings calls are separate events. Before/after market ope
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
 | Oracle | ORCL | Mon, Dec 14, 2026 · After 1:00 pm PST; exact minute unpublished | Mon, Dec 14, 2026 · 2:00 pm PST | [Oracle earnings scheduling announcement](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx), [Issuer announcement distributed by PR Newswire](https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html), [Oracle Q2 FY27 webcast event page](https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx) |
-| Micron Technology | MU | Possible Wed, Dec 16 through Thu, Dec 17, 2026 PST. Issuer gives Dec 17 for results without a release clock or timezone | Thu, Dec 17, 2026 · 1:30 pm PST | [Issuer results date and earnings call announcement](https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7) |
+| Micron Technology | MU | Possible Wed, Dec 16 through Thu, Dec 17, 2026 PST. Issuer gives Dec 17 for results without a release clock or timezone | Earnings call: Thu, Dec 17, 2026 · 1:30 pm PST<br>Post-earnings analyst call: Thu, Dec 17, 2026 · 3:00 pm PST | [Issuer results date and earnings call announcement](https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7), [Micron earnings call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx), [Micron post-earnings analyst call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-Post-Earnings-Analyst-Call-Q1-2017/default.aspx) |
 
 - **ORCL:** Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.
 
-- **MU:** Micron’s dated release range is Wed Dec 16 through Thu Dec 17 PST. Calendar estimates place the release after the Dec 17 close. Micron’s announcement gives no release session or clock. The separate Dec 17 call begins at 1:30 p.m. PST.
+- **MU:** Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.
 
 ## Korea
 
@@ -62,7 +62,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 12. Membership matched Dec 11 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 19 local time for events crossing into the Pacific window. Issuer notices and available exchange schedules supported the current rows. A supplemental Korean feed and some direct issuer requests returned HTTP 403. Japan’s future Dec 19 TDnet page was unavailable and was cross-checked against advance schedules.
+All five selected IBKR watchlists refreshed Dec 13. Membership matched Dec 12 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local schedules were screened through Dec 20 for Pacific boundary events. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Japan’s future Dec 20 TDnet page was unavailable. Accessible issuer pages, exchange filings and advance calendars supplemented those sources.
 
 ## Schedule changes
 
@@ -329,6 +329,8 @@ All five selected IBKR watchlists refreshed Dec 12. Membership matched Dec 11 (U
 - **2026-12-10:** Micron’s issuer notice confirms its Dec 17 results date and a separate Thu Dec 17 call at 1:30 p.m. PST. The release retains its possible Dec 16–17 Pacific range because the issuer did not publish a release session or timezone.
 
 - **2026-12-11:** ShunSin’s issuer announcement and newly posted exchange slides confirm that the Dec 11 local investor webcast covered Q3 financial results. The scheduled time was Fri Dec 11 at midnight PST. A separate release time is unpublished.
+
+- **2026-12-13:** Added Micron’s separately scheduled Dec 17 post-earnings analyst call, 3:00 p.m. PST (6:00 p.m. Eastern). The main earnings call remains at 1:30 p.m. PST. The issuer gives no release clock or session.
 
 ## Updates and history
 

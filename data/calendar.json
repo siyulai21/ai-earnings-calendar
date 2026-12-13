@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-12 09:00 AM PST",
+  "updated_at_pacific": "2026-12-13 12:30 PM PST",
   "regions": [
     "United States",
     "Korea",
@@ -3525,11 +3525,11 @@
         }
       ],
       "notes": "The Dec 15 issuer filing links Phison’s previously released Q3 results deck. The forum recap is scheduled for Mon Dec 14 at 9:30 p.m. PST.",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-13",
       "confidence": "Company/exchange-published dated schedule; unpublished release minutes remain explicit",
       "verification": {
-        "attempted_on": "2026-12-12",
-        "status": "The exchange conference calendar and linked quarterly slides reconfirm the Dec 15 13:30 Taipei Q3 results review."
+        "attempted_on": "2026-12-13",
+        "status": "The Taiwan exchange and TDCC schedules still list the Dec 15 13:30 Taipei presentation and link the issuer’s Q3 financial results deck."
       },
       "presentations": [
         {
@@ -7452,10 +7452,10 @@
       ],
       "source_timing": "The issuer lists Nov 19 13:50, Nov 20 11:00, Nov 23 13:00 and Nov 24 15:30 local Taiwan time. Each disclosure links the 2026 Third Quarter Investor Presentation. The Dec 3 issuer notice lists 09:00 Singapore time and links the Q3 investor presentation for its review of previously released performance. The Dec 15 disclosure gives 14:50 Taipei and links the issuer’s Q3 investor presentation, which includes the Q3 financial statements.",
       "notes": "These conference sessions reference previously released Q3 results. The dates and clocks are the issuer’s listed event times. Multi-day listings leave individual appointments unpublished.",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-13",
       "verification": {
-        "attempted_on": "2026-12-12",
-        "status": "The exchange conference calendar and linked quarterly slides reconfirm the Dec 15 14:50 Taipei Q3 results review."
+        "attempted_on": "2026-12-13",
+        "status": "The Taiwan exchange notice still lists the Dec 15 14:50 Taipei Q3 recap and links the issuer’s results deck."
       }
     },
     {
@@ -8782,11 +8782,11 @@
           "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
         }
       ],
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-13",
       "confidence": "Issuer-confirmed release session and separate call time",
       "verification": {
-        "attempted_on": "2026-12-12",
-        "status": "Issuer release and event pages reconfirm Dec 14 after the U.S. market close and a separate 4:00 p.m. Central webcast."
+        "attempted_on": "2026-12-13",
+        "status": "Issuer release and webcast pages reconfirm Dec 14 after the U.S. market close and the separate 4:00 p.m. Central earnings call."
       },
       "notes": "Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.",
       "schedule_history": [
@@ -8980,22 +8980,39 @@
       },
       "call": {
         "type": "call",
-        "at": "2026-12-17T14:30:00-07:00"
+        "at": "2026-12-17T14:30:00-07:00",
+        "label": "Earnings call"
       },
-      "source_timing": "The Nov 19 issuer announcement gives Dec 17, 2026 as the results date. It identifies 2:30 p.m. Mountain time for the earnings call only.",
+      "source_timing": "The Nov 19 issuer announcement gives Dec 17, 2026 as the results date. It identifies 2:30 p.m. Mountain time for the earnings call only. The issuer independently lists the earnings call at 16:30 Eastern and the separate post-earnings analyst call at 18:00 Eastern on Dec 17, 2026.",
       "sources": [
         {
           "label": "Issuer results date and earnings call announcement",
           "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7"
+        },
+        {
+          "label": "Micron earnings call event page",
+          "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx"
+        },
+        {
+          "label": "Micron post-earnings analyst call event page",
+          "url": "https://investors.micron.com/events-and-presentations/event-details/2026/Microns-Post-Earnings-Analyst-Call-Q1-2017/default.aspx"
         }
       ],
       "confidence": "Issuer-confirmed results date and separate call time",
-      "checked_on": "2026-12-12",
-      "notes": "Micron’s dated release range is Wed Dec 16 through Thu Dec 17 PST. Calendar estimates place the release after the Dec 17 close. Micron’s announcement gives no release session or clock. The separate Dec 17 call begins at 1:30 p.m. PST.",
+      "checked_on": "2026-12-13",
+      "notes": "Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.",
       "verification": {
-        "attempted_on": "2026-12-12",
-        "status": "Issuer notice reconfirms Dec 17 results and the separate 2:30 p.m. Mountain call. No release clock, session or timezone was stated."
-      }
+        "attempted_on": "2026-12-13",
+        "status": "Issuer event pages separately list the Dec 17 earnings call at 4:30 p.m. ET and the post-earnings analyst call at 6:00 p.m. ET. The issuer still gives no release clock or session."
+      },
+      "presentations": [
+        {
+          "type": "call",
+          "label": "Post-earnings analyst call",
+          "at": "2026-12-17T18:00:00-05:00",
+          "source_timing": "Dec 17, 2026 at 6:00 p.m. Eastern on the issuer analyst-call page."
+        }
+      ]
     },
     {
       "id": "6451-2026Q3-results-webcast",
@@ -9179,7 +9196,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 12. Membership matched Dec 11 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 19 local time for events crossing into the Pacific window. Issuer notices and available exchange schedules supported the current rows. A supplemental Korean feed and some direct issuer requests returned HTTP 403. Japan’s future Dec 19 TDnet page was unavailable and was cross-checked against advance schedules.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 13. Membership matched Dec 12 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local schedules were screened through Dec 20 for Pacific boundary events. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Japan’s future Dec 20 TDnet page was unavailable. Accessible issuer pages, exchange filings and advance calendars supplemented those sources.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9708,36 +9725,40 @@
     {
       "date": "2026-12-11",
       "note": "ShunSin’s issuer announcement and newly posted exchange slides confirm that the Dec 11 local investor webcast covered Q3 financial results. The scheduled time was Fri Dec 11 at midnight PST. A separate release time is unpublished."
+    },
+    {
+      "date": "2026-12-13",
+      "note": "Added Micron’s separately scheduled Dec 17 post-earnings analyst call, 3:00 p.m. PST (6:00 p.m. Eastern). The main earnings call remains at 1:30 p.m. PST. The issuer gives no release clock or session."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-12",
-      "status": "All 74 entries screened with U.S. and global calendars through Dec 19. Oracle and Micron were reconfirmed with issuer announcements. Micron’s release session and clock remain unpublished by the issuer."
+      "screened_on": "2026-12-13",
+      "status": "All 74 entries screened against U.S. and global calendars through Dec 20 local dates. Reconfirmed Oracle and Micron with issuer notices. Micron’s investor site separately lists its post-earnings analyst call."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-12",
-      "status": "All 31 entries screened with both pages of the Korea Exchange schedule, IRGO and issuer filing indexes. No qualifying schedule was verified. The supplemental DART-derived daily feed returned HTTP 403."
+      "screened_on": "2026-12-13",
+      "status": "All 31 entries screened with Korea Exchange calendar pages, IRGO and issuer filing indexes. No qualifying schedule was verified. The supplemental DART-derived feed returned HTTP 403."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-12",
-      "status": "All 67 entries screened with currently posted JPX workbooks, TDnet and local schedules through Dec 19. No qualifying schedule was verified. The TDnet page for future Dec 19 was unavailable; advance schedules were used for that date."
+      "screened_on": "2026-12-13",
+      "status": "All 67 entries screened with currently posted JPX workbooks, TDnet and local calendars through Dec 20 local dates. No qualifying schedule was verified. Advance calendars were used for Dec 20 because the future TDnet page was unavailable."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-12",
-      "status": "All 57 entries screened through Dec 19 against the exchange conference calendar and both exchanges’ material disclosures. ITEQ and Phison’s presentation schedules and their Q3 financial slides were reconfirmed."
+      "screened_on": "2026-12-13",
+      "status": "All 57 entries screened against the Taiwan exchange calendar and material filings through Dec 20 local dates. Phison and ITEQ’s quarterly recaps were reconfirmed."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-12",
-      "status": "All 10 entries screened against global and issuer calendars through Dec 19. Browser-accessible issuer materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
+      "screened_on": "2026-12-13",
+      "status": "All 10 entries screened against global and issuer calendars through Dec 20. Browser-accessible issuer information supplemented direct HTTP 403 responses. No qualifying schedule was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-12",
-  "window_end": "2026-12-18"
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-19"
 }
