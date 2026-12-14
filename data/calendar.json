@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-13 12:30 PM PST",
+  "updated_at_pacific": "2026-12-14 09:05 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -3525,11 +3525,11 @@
         }
       ],
       "notes": "The Dec 15 issuer filing links Phison’s previously released Q3 results deck. The forum recap is scheduled for Mon Dec 14 at 9:30 p.m. PST.",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "confidence": "Company/exchange-published dated schedule; unpublished release minutes remain explicit",
       "verification": {
-        "attempted_on": "2026-12-13",
-        "status": "The Taiwan exchange and TDCC schedules still list the Dec 15 13:30 Taipei presentation and link the issuer’s Q3 financial results deck."
+        "attempted_on": "2026-12-14",
+        "status": "The Taiwan exchange notice confirms Dec 15 at 13:30 Taipei and links the issuer’s Q3 results deck."
       },
       "presentations": [
         {
@@ -4427,7 +4427,7 @@
         "at": "2026-11-10T15:00:00+08:00",
         "type": "presentation"
       },
-      "source_timing": "TWSE timestamps the Q3 results disclosure Nov 10 at 14:58:32 Taipei time. Issuer notices list the Taipei presentation Nov 10 15:00 UTC+8. UBS Hong Kong meetings Nov 12 13:00–15:50 and Nov 13 10:00–15:50. J.P. Morgan Hong Kong meetings Nov 17 13:00–15:50 and Nov 18 09:00–11:50. All four windows are Hong Kong time. The issuer also lists its Taishin Q3 briefing for Nov 25 at 15:15 Taipei time. The Yuanta Q4 investment forum listing says Dec 2 at 15:00 Taipei and specifies a review of the company’s Q3 financial and business results. The issuer filing lists a Dec 7 09:00 Singapore presentation and specifies a review of third-quarter business and financial results.",
+      "source_timing": "TWSE timestamps the Q3 results disclosure Nov 10 at 14:58:32 Taipei time. Issuer notices list the Taipei presentation Nov 10 15:00 UTC+8. UBS Hong Kong meetings Nov 12 13:00–15:50 and Nov 13 10:00–15:50. J.P. Morgan Hong Kong meetings Nov 17 13:00–15:50 and Nov 18 09:00–11:50. All four windows are Hong Kong time. The issuer also lists its Taishin Q3 briefing for Nov 25 at 15:15 Taipei time. The Yuanta Q4 investment forum listing says Dec 2 at 15:00 Taipei and specifies a review of the company’s Q3 financial and business results. The issuer filing lists a Dec 7 09:00 Singapore presentation and specifies a review of third-quarter business and financial results. The December exchange notice lists a Fubon Securities briefing for Dec 21 at 14:30 Taipei and specifies a review of Q3 business and financial results.",
       "sources": [
         {
           "label": "TWSE material announcement feed with posting timestamp",
@@ -4472,14 +4472,18 @@
         {
           "label": "Issuer slides for the Nomura Singapore presentation",
           "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261203E001.pdf&functionName=t100sb02_1"
+        },
+        {
+          "label": "Taiwan Depository & Clearing Corporation conference calendar",
+          "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=67"
         }
       ],
-      "notes": "Consolidated results posted Mon Nov 9 at 10:58 p.m. PST. UBS meetings fall Wed Nov 11 and Thu Nov 12 PST. J.P. Morgan meetings fall Mon Nov 16 and Tue Nov 17 PST. Individual appointment times remain unpublished. A later Taishin briefing is Tue Nov 24 at 11:15 p.m. PST. The separate Yuanta Q3 recap is Tue Dec 1 at 11:00 p.m. PST.",
-      "checked_on": "2026-12-06",
+      "notes": "The Fubon briefing is Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 in Taipei) and reviews previously released Q3 results.",
+      "checked_on": "2026-12-14",
       "confidence": "Issuer/exchange-published dated schedule; unpublished components remain explicit",
       "verification": {
-        "attempted_on": "2026-12-06",
-        "status": "The current exchange filing repeats the Dec 7 09:00 Singapore briefing and links Q3 materials."
+        "attempted_on": "2026-12-14",
+        "status": "The Taiwan exchange notice and TDCC listing confirm Dec 21 at 14:30 Taipei. The exchange notice identifies third-quarter business and financial results as the topic."
       },
       "presentations": [
         {
@@ -4524,6 +4528,12 @@
           "type": "presentation",
           "label": "Nomura Taiwan Corporate Day Q3 results recap",
           "at": "2026-12-07T09:00:00+08:00"
+        },
+        {
+          "type": "presentation",
+          "label": "Fubon Securities Q3 results recap",
+          "at": "2026-12-21T14:30:00+08:00",
+          "source_timing": "The listed Fubon Securities briefing is Dec 21 at 14:30 in Taipei and covers third-quarter business and financial results."
         }
       ],
       "schedule_history": [
@@ -7452,10 +7462,10 @@
       ],
       "source_timing": "The issuer lists Nov 19 13:50, Nov 20 11:00, Nov 23 13:00 and Nov 24 15:30 local Taiwan time. Each disclosure links the 2026 Third Quarter Investor Presentation. The Dec 3 issuer notice lists 09:00 Singapore time and links the Q3 investor presentation for its review of previously released performance. The Dec 15 disclosure gives 14:50 Taipei and links the issuer’s Q3 investor presentation, which includes the Q3 financial statements.",
       "notes": "These conference sessions reference previously released Q3 results. The dates and clocks are the issuer’s listed event times. Multi-day listings leave individual appointments unpublished.",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "verification": {
-        "attempted_on": "2026-12-13",
-        "status": "The Taiwan exchange notice still lists the Dec 15 14:50 Taipei Q3 recap and links the issuer’s results deck."
+        "attempted_on": "2026-12-14",
+        "status": "The Taiwan exchange notice confirms Dec 15 at 14:50 Taipei and links the issuer’s Q3 results deck."
       }
     },
     {
@@ -8782,11 +8792,11 @@
           "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
         }
       ],
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "confidence": "Issuer-confirmed release session and separate call time",
       "verification": {
-        "attempted_on": "2026-12-13",
-        "status": "Issuer release and webcast pages reconfirm Dec 14 after the U.S. market close and the separate 4:00 p.m. Central earnings call."
+        "attempted_on": "2026-12-14",
+        "status": "The issuer’s date notice and webcast page reconfirm Dec 14 after the U.S. close and the 4:00 p.m. Central earnings call."
       },
       "notes": "Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.",
       "schedule_history": [
@@ -8999,11 +9009,11 @@
         }
       ],
       "confidence": "Issuer-confirmed results date and separate call time",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-14",
       "notes": "Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.",
       "verification": {
-        "attempted_on": "2026-12-13",
-        "status": "Issuer event pages separately list the Dec 17 earnings call at 4:30 p.m. ET and the post-earnings analyst call at 6:00 p.m. ET. The issuer still gives no release clock or session."
+        "attempted_on": "2026-12-14",
+        "status": "The results date notice and issuer event pages reconfirm Dec 17, the 4:30 p.m. Eastern earnings call and the 6:00 p.m. Eastern analyst call. The release clock and session remain unpublished."
       },
       "presentations": [
         {
@@ -9196,7 +9206,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 13. Membership matched Dec 12 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local schedules were screened through Dec 20 for Pacific boundary events. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Japan’s future Dec 20 TDnet page was unavailable. Accessible issuer pages, exchange filings and advance calendars supplemented those sources.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 14. Membership matched Dec 13 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local dates through Dec 21 were checked for Pacific boundary events. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Accessible exchange filings, calendars and issuer pages provided cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9729,36 +9739,40 @@
     {
       "date": "2026-12-13",
       "note": "Added Micron’s separately scheduled Dec 17 post-earnings analyst call, 3:00 p.m. PST (6:00 p.m. Eastern). The main earnings call remains at 1:30 p.m. PST. The issuer gives no release clock or session."
+    },
+    {
+      "date": "2026-12-14",
+      "note": "KINIK’s verified Dec 21 Taipei Q3 briefing enters the rolling window at 10:30 p.m. PST on Sun Dec 20."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-13",
-      "status": "All 74 entries screened against U.S. and global calendars through Dec 20 local dates. Reconfirmed Oracle and Micron with issuer notices. Micron’s investor site separately lists its post-earnings analyst call."
+      "screened_on": "2026-12-14",
+      "status": "All 74 entries screened with U.S. and global calendars through Dec 21. Oracle and Micron schedules were reconfirmed from issuer pages."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-13",
-      "status": "All 31 entries screened with Korea Exchange calendar pages, IRGO and issuer filing indexes. No qualifying schedule was verified. The supplemental DART-derived feed returned HTTP 403."
+      "screened_on": "2026-12-14",
+      "status": "All 31 entries screened with Korea Exchange, IRGO and issuer filing indexes. No qualifying schedule was verified. The supplemental DART-derived feed returned HTTP 403."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-13",
-      "status": "All 67 entries screened with currently posted JPX workbooks, TDnet and local calendars through Dec 20 local dates. No qualifying schedule was verified. Advance calendars were used for Dec 20 because the future TDnet page was unavailable."
+      "screened_on": "2026-12-14",
+      "status": "All 67 entries screened with JPX workbooks, TDnet and Japanese calendars through Dec 21 local dates. No qualifying schedule was verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-13",
-      "status": "All 57 entries screened against the Taiwan exchange calendar and material filings through Dec 20 local dates. Phison and ITEQ’s quarterly recaps were reconfirmed."
+      "screened_on": "2026-12-14",
+      "status": "All 57 entries screened through Dec 21 local dates using the exchange conference calendar and material filings. Phison and ITEQ were reconfirmed. KINIK’s Dec 21 local Q3 recap enters on the Dec 20 Pacific boundary."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-13",
-      "status": "All 10 entries screened against global and issuer calendars through Dec 20. Browser-accessible issuer information supplemented direct HTTP 403 responses. No qualifying schedule was verified."
+      "screened_on": "2026-12-14",
+      "status": "All 10 entries screened with global and issuer calendars through Dec 21 local dates. Browser-accessible issuer materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-19"
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-20"
 }
