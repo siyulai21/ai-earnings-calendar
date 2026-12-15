@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-14 09:05 AM PST",
+  "updated_at_pacific": "2026-12-15 10:18 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -4479,11 +4479,11 @@
         }
       ],
       "notes": "The Fubon briefing is Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 in Taipei) and reviews previously released Q3 results.",
-      "checked_on": "2026-12-14",
+      "checked_on": "2026-12-15",
       "confidence": "Issuer/exchange-published dated schedule; unpublished components remain explicit",
       "verification": {
-        "attempted_on": "2026-12-14",
-        "status": "The Taiwan exchange notice and TDCC listing confirm Dec 21 at 14:30 Taipei. The exchange notice identifies third-quarter business and financial results as the topic."
+        "attempted_on": "2026-12-15",
+        "status": "Exchange conference listing reconfirms Dec 21 at 14:30 Taipei for the Fubon Q3 recap."
       },
       "presentations": [
         {
@@ -8769,15 +8769,13 @@
         "US AI"
       ],
       "release": {
-        "date": "2026-12-14",
-        "session": "after_close",
-        "exchange_timezone": "America/New_York"
+        "at": "2026-12-14T16:05:00-05:00"
       },
       "call": {
         "type": "call",
         "at": "2026-12-14T16:00:00-06:00"
       },
-      "source_timing": "The Dec 7 issuer release gives Mon Dec 14, 2026 after the U.S. market close. Its separate webcast is at 4:00 p.m. Central Standard Time.",
+      "source_timing": "The Dec 7 issuer release gives Mon Dec 14, 2026 after the U.S. market close. Its separate webcast is at 4:00 p.m. Central Standard Time. Oracle’s actual release via PR Newswire is timestamped Dec 14 at 16:05 Eastern Standard Time.",
       "sources": [
         {
           "label": "Oracle earnings scheduling announcement",
@@ -8790,15 +8788,23 @@
         {
           "label": "Oracle Q2 FY27 webcast event page",
           "url": "https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx"
+        },
+        {
+          "label": "Oracle results release via PR Newswire, with timestamp",
+          "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+        },
+        {
+          "label": "Oracle published Q2 results",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
         }
       ],
-      "checked_on": "2026-12-14",
-      "confidence": "Issuer-confirmed release session and separate call time",
+      "checked_on": "2026-12-15",
+      "confidence": "Issuer results release with time-stamped wire distribution and separate earnings call schedule",
       "verification": {
-        "attempted_on": "2026-12-14",
-        "status": "The issuer’s date notice and webcast page reconfirm Dec 14 after the U.S. close and the 4:00 p.m. Central earnings call."
+        "attempted_on": "2026-12-15",
+        "status": "The issuer results release via PR Newswire is timestamped Dec 14 at 16:05 EST. The 4:00 p.m. Central earnings call schedule is separate."
       },
-      "notes": "Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.",
+      "notes": "The issuer’s PR Newswire release is timestamped Mon Dec 14 at 1:05 p.m. PST. The issuer scheduled its separate earnings call at 2:00 p.m. PST.",
       "schedule_history": [
         {
           "recorded_on": "2026-12-01",
@@ -8841,6 +8847,16 @@
               "url": "https://www.marketbeat.com/earnings/reports/2026-9-10-oracle-co-stock/"
             }
           ]
+        },
+        {
+          "recorded_on": "2026-12-15",
+          "release": {
+            "date": "2026-12-14",
+            "session": "after_close",
+            "exchange_timezone": "America/New_York"
+          },
+          "source_timing": "The Dec 7 issuer release gives Mon Dec 14, 2026 after the U.S. market close. Its separate webcast is at 4:00 p.m. Central Standard Time.",
+          "reason": "Actual issuer wire release timestamp is now public. The scheduled after-close window is preserved here."
         }
       ]
     },
@@ -9009,11 +9025,11 @@
         }
       ],
       "confidence": "Issuer-confirmed results date and separate call time",
-      "checked_on": "2026-12-14",
+      "checked_on": "2026-12-15",
       "notes": "Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.",
       "verification": {
-        "attempted_on": "2026-12-14",
-        "status": "The results date notice and issuer event pages reconfirm Dec 17, the 4:30 p.m. Eastern earnings call and the 6:00 p.m. Eastern analyst call. The release clock and session remain unpublished."
+        "attempted_on": "2026-12-15",
+        "status": "Issuer notice and investor calendar reconfirm the Dec 17 results date and separate earnings and analyst calls. The issuer has not published a release time or session."
       },
       "presentations": [
         {
@@ -9062,6 +9078,42 @@
       "verification": {
         "attempted_on": "2026-12-11",
         "status": "Issuer notice and newly posted exchange slides establish Q3 results content. The schedule gives 16:00 Taipei, equal to midnight PST at the start of Dec 11."
+      }
+    },
+    {
+      "id": "6789-2026Q3-yuanta-recap",
+      "ticker": "6789",
+      "company": "VisEra Technologies",
+      "region": "Taiwan",
+      "watchlists": [
+        "Taiwan AI"
+      ],
+      "release": {
+        "note": "Previously released Q3 results. Separate new release time unpublished."
+      },
+      "call": {
+        "type": "presentation",
+        "label": "Yuanta Securities Q3 results recap",
+        "at": "2026-12-16T14:00:00+08:00",
+        "source_timing": "The Taiwan exchange conference notice gives Dec 16, 2026 at 14:00 Taipei."
+      },
+      "source_timing": "The December exchange notice schedules the Yuanta Securities online investor briefing for Dec 16 at 14:00 Taipei. The linked issuer deck is its Nov 5 presentation of 2026 third-quarter results.",
+      "confidence": "Issuer exchange notice and issuer Q3 results deck",
+      "notes": "The webcast reviews previously released Q3 results at 10:00 p.m. PST on Tue Dec 15 (Wed Dec 16 in Taipei).",
+      "sources": [
+        {
+          "label": "Taiwan exchange December conference calendar",
+          "url": "https://irengage.taiwanindex.com.tw/conferenceList"
+        },
+        {
+          "label": "Issuer Q3 results slides filed with the exchange",
+          "url": "https://mopsov.twse.com.tw/nas/STR/678920261215E001.pdf"
+        }
+      ],
+      "checked_on": "2026-12-15",
+      "verification": {
+        "attempted_on": "2026-12-15",
+        "status": "The exchange schedule gives Dec 16 at 14:00 Taipei. The linked issuer deck confirms a Q3 results recap."
       }
     }
   ],
@@ -9206,7 +9258,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 14. Membership matched Dec 13 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local dates through Dec 21 were checked for Pacific boundary events. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Accessible exchange filings, calendars and issuer pages provided cross-checks.",
+  "coverage_note": "Partial verification on Dec 15. The IBKR watchlist index timed out on repeated attempts. Public sources were screened using the last successfully verified Dec 14 roster across all five selected groups. Current membership changes could not be checked. Local dates through Dec 22 were screened for Pacific boundary events. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Available exchange filings and issuer pages provided cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9743,36 +9795,44 @@
     {
       "date": "2026-12-14",
       "note": "KINIK’s verified Dec 21 Taipei Q3 briefing enters the rolling window at 10:30 p.m. PST on Sun Dec 20."
+    },
+    {
+      "date": "2026-12-15",
+      "note": "VisEra’s Taiwan exchange filing and Q3 slides confirm a Yuanta Securities results recap on Tue Dec 15 at 10:00 p.m. PST (Wed Dec 16 at 14:00 Taipei)."
+    },
+    {
+      "date": "2026-12-15",
+      "note": "Historical timing verified for Oracle’s Dec 14 release at 1:05 p.m. PST via PR Newswire. The separate earnings call was scheduled for 2:00 p.m. PST."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-14",
-      "status": "All 74 entries screened with U.S. and global calendars through Dec 21. Oracle and Micron schedules were reconfirmed from issuer pages."
+      "screened_on": "2026-12-15",
+      "status": "Partial watchlist verification. Using the Dec 14 roster of 74 entries, screened through Dec 22 with U.S. and global calendars. Micron’s schedules and Oracle’s historical wire timestamp were confirmed."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-14",
-      "status": "All 31 entries screened with Korea Exchange, IRGO and issuer filing indexes. No qualifying schedule was verified. The supplemental DART-derived feed returned HTTP 403."
+      "screened_on": "2026-12-15",
+      "status": "Partial watchlist verification. Using the Dec 14 roster of 31 entries, screened through Dec 22 against the Korea Exchange calendar, IRGO and issuer filing indexes. The supplemental DART-derived feed returned HTTP 403. No qualifying schedule was verified."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-14",
-      "status": "All 67 entries screened with JPX workbooks, TDnet and Japanese calendars through Dec 21 local dates. No qualifying schedule was verified."
+      "screened_on": "2026-12-15",
+      "status": "Partial watchlist verification. Using the Dec 14 roster of 67 entries, screened through Dec 22 against JPX workbooks, TDnet and domestic calendars. No qualifying schedule was verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-14",
-      "status": "All 57 entries screened through Dec 21 local dates using the exchange conference calendar and material filings. Phison and ITEQ were reconfirmed. KINIK’s Dec 21 local Q3 recap enters on the Dec 20 Pacific boundary."
+      "screened_on": "2026-12-15",
+      "status": "Partial watchlist verification. Using the Dec 14 roster of 57 entries, screened through Dec 22 with exchange calendars and filings. KINIK was reconfirmed and VisEra’s Q3 recap added."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-14",
-      "status": "All 10 entries screened with global and issuer calendars through Dec 21 local dates. Browser-accessible issuer materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
+      "screened_on": "2026-12-15",
+      "status": "Partial watchlist verification. Using the Dec 14 roster of 10 entries, screened through Dec 22 against global and issuer calendars. Browser-accessible materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-14",
-  "window_end": "2026-12-20"
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-21"
 }

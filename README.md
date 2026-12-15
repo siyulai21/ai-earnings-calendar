@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Mon, Dec 14, 2026–Sun, Dec 20, 2026 · Verified: 2026-12-14 09:05 AM PST**
+**Next 7 days: Tue, Dec 15, 2026–Mon, Dec 21, 2026 · Verified: 2026-12-15 10:18 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Mon, Dec 14, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Tue, Dec 15, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -12,7 +12,7 @@ Regions follow the selected IBKR watchlist groups: US AI, Korean AI, Japan AI, T
 
 Results releases and earnings calls are separate events. Before/after market open/close uses the relevant exchange; U.S. regular hours are 6:30 a.m.–1:00 p.m. Pacific. Session labels do not establish an exact release minute.
 
-**5 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
+**3 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
 
 [United States](#united-states) · [Korea](#korea) · [Japan](#japan) · [Taiwan](#taiwan) · [Europe](#europe)
 
@@ -20,10 +20,7 @@ Results releases and earnings calls are separate events. Before/after market ope
 
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
-| 🟢 **TODAY** · **Oracle** | ORCL | 🟢 **TODAY** — Mon, Dec 14, 2026 · After 1:00 pm PST; exact minute unpublished | 🟢 **TODAY** — Mon, Dec 14, 2026 · 2:00 pm PST | [Oracle earnings scheduling announcement](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx), [Issuer announcement distributed by PR Newswire](https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html), [Oracle Q2 FY27 webcast event page](https://investor.oracle.com/events-and-presentations/event-details/2026/Q2-FY27-Earnings/default.aspx) |
 | Micron Technology | MU | Possible Wed, Dec 16 through Thu, Dec 17, 2026 PST. Issuer gives Dec 17 for results without a release clock or timezone | Earnings call: Thu, Dec 17, 2026 · 1:30 pm PST<br>Post-earnings analyst call: Thu, Dec 17, 2026 · 3:00 pm PST | [Issuer results date and earnings call announcement](https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7), [Micron earnings call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx), [Micron post-earnings analyst call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-Post-Earnings-Analyst-Call-Q1-2017/default.aspx) |
-
-- **ORCL:** Mon Dec 14 after the U.S. market close. Exact release minute unpublished. The separate call is Mon Dec 14 at 2:00 p.m. PST.
 
 - **MU:** Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.
 
@@ -39,15 +36,12 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
-| 🟢 **TODAY** · **Phison Electronics** | 8299 | Separate results release date/time not established by the presentation disclosure | Call or presentation scheduled before this window<br>🟢 **TODAY** — Mega / SinoPac Securities Q3 results recap: Mon, Dec 14, 2026 · 9:30 pm PST (presentation) | [Issuer conference disclosure; November filter](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Issuer slides linked from the exchange](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=829920261106E001.pdf&functionName=t100sb02_1), [Issuer notice in the Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Exchange-filed Q3 slides linked from the Dec 15 notice](https://mopsov.twse.com.tw/nas/STR/829920261106E001.pdf) |
-| 🟢 **TODAY** · **ITEQ Corporation** | 6213 | Previously released Q3 results. Separate original posting time unpublished here. | Separate new earnings call unpublished<br>🟢 **TODAY** — Mega Securities Q3 results recap: Mon, Dec 14, 2026 · 10:50 pm PST (presentation) | [Issuer conference disclosure in the November exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Exchange-linked Q3 results materials](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=621320261117E001.pdf&functionName=t100sb02_1), [Issuer notice in the Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Full Dec 7 issuer disclosure for the Nomura meetings](https://moneydj.emega.com.tw/z/zf/zfz/zfz_D4D1382B-07FB-4C0E-8F59-DDF17E9B747B.djhtm), [Exchange-filed Q3 slides linked from the Dec 15 notice](https://mopsov.twse.com.tw/nas/STR/621320261117E001.pdf) |
+| 🟢 **TODAY** · **VisEra Technologies** | 6789 | Previously released Q3 results. Separate new release time unpublished. | Yuanta Securities Q3 results recap: 🟢 **TODAY** — Tue, Dec 15, 2026 · 10:00 pm PST (presentation) | [Taiwan exchange December conference calendar](https://irengage.taiwanindex.com.tw/conferenceList), [Issuer Q3 results slides filed with the exchange](https://mopsov.twse.com.tw/nas/STR/678920261215E001.pdf) |
 | KINIK | 1560 | Release scheduled before this window | Call or presentation scheduled before this window<br>Fubon Securities Q3 results recap: Sun, Dec 20, 2026 · 10:30 pm PST (presentation) | [TWSE material announcement feed with posting timestamp](https://openapi.twse.com.tw/v1/opendata/t187ap04_L), [Full results disclosure reproduced by CNA](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%B8%AD%E7%A0%82%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%B0%91%E5%9C%8B115%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-071533398.html), [Issuer conference disclosure; November filter](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Full issuer UBS meeting disclosure reproduced by MoneyLink](https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2437381002), [Full issuer J.P. Morgan meeting disclosure reproduced by nStock](https://www.nstock.tw/news/article_m?id=554543), [Exchange-linked Q3 slides for Taishin forum](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261110E001.pdf&functionName=t100sb02_1), [Issuer notice in the December exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Issuer Q3 results materials linked from the Yuanta notice](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261120E001.pdf&functionName=t100sb02_1), [Reproduction of the issuer’s Nov 20 filing with local schedule](https://newjust.masterlink.com.tw/z/zf/zfz/zfz_698F8A1F-FE6A-4A26-B222-A536F56182C4.djhtm), [Reproduction of KINIK's Nov 27 issuer filing](https://moneydj.emega.com.tw/z/zf/zfz/zfz_96982FDA-8BB0-487F-986D-E322E7F9F5D3.djhtm), [Issuer slides for the Nomura Singapore presentation](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261203E001.pdf&functionName=t100sb02_1), [Taiwan Depository & Clearing Corporation conference calendar](https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=67) |
-
-- **8299:** The Dec 15 issuer filing links Phison’s previously released Q3 results deck. The forum recap is scheduled for Mon Dec 14 at 9:30 p.m. PST.
 
 - **1560:** The Fubon briefing is Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 in Taipei) and reviews previously released Q3 results.
 
-- **6213:** These conference sessions reference previously released Q3 results. The dates and clocks are the issuer’s listed event times. Multi-day listings leave individual appointments unpublished.
+- **6789:** The webcast reviews previously released Q3 results at 10:00 p.m. PST on Tue Dec 15 (Wed Dec 16 in Taipei).
 
 ## Europe
 
@@ -65,7 +59,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 14. Membership matched Dec 13 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local dates through Dec 21 were checked for Pacific boundary events. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Accessible exchange filings, calendars and issuer pages provided cross-checks.
+Partial verification on Dec 15. The IBKR watchlist index timed out on repeated attempts. Public sources were screened using the last successfully verified Dec 14 roster across all five selected groups. Current membership changes could not be checked. Local dates through Dec 22 were screened for Pacific boundary events. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Available exchange filings and issuer pages provided cross-checks.
 
 ## Schedule changes
 
@@ -336,6 +330,10 @@ All five selected IBKR watchlists refreshed Dec 14. Membership matched Dec 13 (U
 - **2026-12-13:** Added Micron’s separately scheduled Dec 17 post-earnings analyst call, 3:00 p.m. PST (6:00 p.m. Eastern). The main earnings call remains at 1:30 p.m. PST. The issuer gives no release clock or session.
 
 - **2026-12-14:** KINIK’s verified Dec 21 Taipei Q3 briefing enters the rolling window at 10:30 p.m. PST on Sun Dec 20.
+
+- **2026-12-15:** VisEra’s Taiwan exchange filing and Q3 slides confirm a Yuanta Securities results recap on Tue Dec 15 at 10:00 p.m. PST (Wed Dec 16 at 14:00 Taipei).
+
+- **2026-12-15:** Historical timing verified for Oracle’s Dec 14 release at 1:05 p.m. PST via PR Newswire. The separate earnings call was scheduled for 2:00 p.m. PST.
 
 ## Updates and history
 
