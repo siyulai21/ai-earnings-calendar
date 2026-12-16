@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-15 10:18 AM PST",
+  "updated_at_pacific": "2026-12-16 09:06 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -4479,11 +4479,11 @@
         }
       ],
       "notes": "The Fubon briefing is Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 in Taipei) and reviews previously released Q3 results.",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "confidence": "Issuer/exchange-published dated schedule; unpublished components remain explicit",
       "verification": {
-        "attempted_on": "2026-12-15",
-        "status": "Exchange conference listing reconfirms Dec 21 at 14:30 Taipei for the Fubon Q3 recap."
+        "attempted_on": "2026-12-16",
+        "status": "The Taiwan exchange schedule still lists the Q3 results recap for Dec 21 at 14:30 Taipei."
       },
       "presentations": [
         {
@@ -9025,11 +9025,11 @@
         }
       ],
       "confidence": "Issuer-confirmed results date and separate call time",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "notes": "Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.",
       "verification": {
-        "attempted_on": "2026-12-15",
-        "status": "Issuer notice and investor calendar reconfirm the Dec 17 results date and separate earnings and analyst calls. The issuer has not published a release time or session."
+        "attempted_on": "2026-12-16",
+        "status": "Micron’s issuer notice and event pages confirm the Dec 17 date and the separate 4:30 p.m. and 6:00 p.m. Eastern calls. The issuer gives no release time or session."
       },
       "presentations": [
         {
@@ -9110,10 +9110,10 @@
           "url": "https://mopsov.twse.com.tw/nas/STR/678920261215E001.pdf"
         }
       ],
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-16",
       "verification": {
-        "attempted_on": "2026-12-15",
-        "status": "The exchange schedule gives Dec 16 at 14:00 Taipei. The linked issuer deck confirms a Q3 results recap."
+        "attempted_on": "2026-12-16",
+        "status": "The Taiwan exchange disclosure reconfirms the Dec 16 at 14:00 Taipei presentation, which falls on Dec 15 Pacific."
       }
     }
   ],
@@ -9256,9 +9256,33 @@
         "attempted_on": "2026-12-03",
         "status": "Unconfirmed individual slot. Host dates and issuer's Q3 agenda verified."
       }
+    },
+    {
+      "ticker": "3167",
+      "company": "Ta Liang Technology",
+      "region": "Taiwan",
+      "watchlists": [
+        "Taiwan AI"
+      ],
+      "candidate": {
+        "at": "2026-12-21T14:30:00+08:00",
+        "type": "presentation"
+      },
+      "note": "The exchange lists a KGI Securities operating briefing for Dec 21 at 14:30 Taipei time. The filing gives an operating overview, and a quarterly results agenda remains unverified.",
+      "sources": [
+        {
+          "label": "Taiwan exchange December investor conference calendar",
+          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        }
+      ],
+      "checked_on": "2026-12-16",
+      "verification": {
+        "attempted_on": "2026-12-16",
+        "status": "Briefing time verified. Quarterly financial results content unconfirmed."
+      }
     }
   ],
-  "coverage_note": "Partial verification on Dec 15. The IBKR watchlist index timed out on repeated attempts. Public sources were screened using the last successfully verified Dec 14 roster across all five selected groups. Current membership changes could not be checked. Local dates through Dec 22 were screened for Pacific boundary events. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Available exchange filings and issuer pages provided cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 16. The roster matched the last successful Dec 14 pull (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local dates through Dec 23 were screened for Pacific boundary events. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Available exchange disclosures, issuer pages and calendars supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9808,31 +9832,31 @@
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-15",
-      "status": "Partial watchlist verification. Using the Dec 14 roster of 74 entries, screened through Dec 22 with U.S. and global calendars. Micron’s schedules and Oracle’s historical wire timestamp were confirmed."
+      "screened_on": "2026-12-16",
+      "status": "All 74 entries screened through Dec 23 with U.S. and global calendars. Micron’s two calls were reconfirmed on issuer pages. The release hour and trading session remain unpublished by the issuer."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-15",
-      "status": "Partial watchlist verification. Using the Dec 14 roster of 31 entries, screened through Dec 22 against the Korea Exchange calendar, IRGO and issuer filing indexes. The supplemental DART-derived feed returned HTTP 403. No qualifying schedule was verified."
+      "screened_on": "2026-12-16",
+      "status": "All 31 entries screened through Dec 23 with the Korea Exchange schedule, IRGO and local filing indexes. The supplemental DART-derived daily feed returned HTTP 403. No qualifying schedule was verified."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-15",
-      "status": "Partial watchlist verification. Using the Dec 14 roster of 67 entries, screened through Dec 22 against JPX workbooks, TDnet and domestic calendars. No qualifying schedule was verified."
+      "screened_on": "2026-12-16",
+      "status": "All 67 entries screened through Dec 23 with JPX, TDnet and Japanese earnings calendars. No qualifying schedule was verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-15",
-      "status": "Partial watchlist verification. Using the Dec 14 roster of 57 entries, screened through Dec 22 with exchange calendars and filings. KINIK was reconfirmed and VisEra’s Q3 recap added."
+      "screened_on": "2026-12-16",
+      "status": "All 57 entries screened through Dec 23 against the exchange investor conference calendar and material disclosures. KINIK’s Q3 recap was reconfirmed. The Ta Liang operating briefing remains a candidate because quarterly content is unverified."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-15",
-      "status": "Partial watchlist verification. Using the Dec 14 roster of 10 entries, screened through Dec 22 against global and issuer calendars. Browser-accessible materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
+      "screened_on": "2026-12-16",
+      "status": "All 10 entries screened through Dec 23 using global and issuer calendars. Accessible issuer materials supplemented direct HTTP 403 responses. No qualifying schedule was verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-15",
-  "window_end": "2026-12-21"
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22"
 }
