@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Wed, Dec 16, 2026–Tue, Dec 22, 2026 · Verified: 2026-12-16 09:06 AM PST**
+**Next 7 days: Thu, Dec 17, 2026–Wed, Dec 23, 2026 · Verified: 2026-12-17 09:04 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Wed, Dec 16, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Thu, Dec 17, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -20,7 +20,7 @@ Results releases and earnings calls are separate events. Before/after market ope
 
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
-| 🟡 **POSSIBLY TODAY** · **Micron Technology** | MU | 🟡 **POSSIBLY TODAY** — Possible Wed, Dec 16 through Thu, Dec 17, 2026 PST. Issuer gives Dec 17 for results without a release clock or timezone | Earnings call: Thu, Dec 17, 2026 · 1:30 pm PST<br>Post-earnings analyst call: Thu, Dec 17, 2026 · 3:00 pm PST | [Issuer results date and earnings call announcement](https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7), [Micron earnings call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx), [Micron post-earnings analyst call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-Post-Earnings-Analyst-Call-Q1-2017/default.aspx) |
+| 🟢 **TODAY** · **Micron Technology** | MU | 🟡 **POSSIBLY TODAY** — Possible Wed, Dec 16 through Thu, Dec 17, 2026 PST. Issuer gives Dec 17 for results without a release clock or timezone | Earnings call: 🟢 **TODAY** — Thu, Dec 17, 2026 · 1:30 pm PST<br>🟢 **TODAY** — Post-earnings analyst call: Thu, Dec 17, 2026 · 3:00 pm PST | [Issuer results date and earnings call announcement](https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7), [Micron earnings call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx), [Micron post-earnings analyst call event page](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-Post-Earnings-Analyst-Call-Q1-2017/default.aspx) |
 
 - **MU:** Micron’s reported release date leaves a possible Dec 16–17 PST range because the issuer has not stated the release clock or timezone. Third-party calendars estimate after the Dec 17 close. The earnings call is Dec 17 at 1:30 p.m. PST and the separate post-earnings analyst call is at 3:00 p.m. PST.
 
@@ -58,7 +58,9 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Ta Liang Technology (3167, Taiwan):** The exchange lists a KGI Securities operating briefing for Dec 21 at 14:30 Taipei time. The filing gives an operating overview, and a quarterly results agenda remains unverified. **Sun, Dec 20, 2026 · 10:30 pm PST.** [Taiwan exchange December investor conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 16. The roster matched the last successful Dec 14 pull (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local dates through Dec 23 were screened for Pacific boundary events. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Available exchange disclosures, issuer pages and calendars supplied cross-checks.
+- **Favite (3535, Taiwan):** The Taiwan exchange notice confirms a Taishin Securities investor briefing for Dec 18 at 13:30 Taipei. The notice and available company materials leave the quarterly results agenda unverified. **Thu, Dec 17, 2026 · 9:30 pm PST.** [Taiwan exchange December investor conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Full issuer filing reproduced by MoneyLink](https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=2459866002)
+
+All five selected IBKR watchlists refreshed Dec 17. Membership matched Dec 16 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). Local dates through Dec 24 were screened for events crossing into the Pacific window. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Public exchange disclosures, issuer pages and calendars supplied cross-checks.
 
 ## Schedule changes
 
