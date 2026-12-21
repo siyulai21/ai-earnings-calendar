@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Sun, Dec 20, 2026–Sat, Dec 26, 2026 · Verified: 2026-12-20 08:58 AM PST**
+**Next 7 days: Mon, Dec 21, 2026–Sun, Dec 27, 2026 · Verified: 2026-12-21 09:08 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Sun, Dec 20, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Mon, Dec 21, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -32,9 +32,9 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
-| 🟢 **TODAY** · **KINIK** | 1560 | Release scheduled before this window | Call or presentation scheduled before this window<br>🟢 **TODAY** — Fubon Securities Q3 results recap: Sun, Dec 20, 2026 · 10:30 pm PST (presentation) | [TWSE material announcement feed with posting timestamp](https://openapi.twse.com.tw/v1/opendata/t187ap04_L), [Full results disclosure reproduced by CNA](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%B8%AD%E7%A0%82%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%B0%91%E5%9C%8B115%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-071533398.html), [Issuer conference disclosure; November filter](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Full issuer UBS meeting disclosure reproduced by MoneyLink](https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2437381002), [Full issuer J.P. Morgan meeting disclosure reproduced by nStock](https://www.nstock.tw/news/article_m?id=554543), [Exchange-linked Q3 slides for Taishin forum](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261110E001.pdf&functionName=t100sb02_1), [Issuer notice in the December exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Issuer Q3 results materials linked from the Yuanta notice](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261120E001.pdf&functionName=t100sb02_1), [Reproduction of the issuer’s Nov 20 filing with local schedule](https://newjust.masterlink.com.tw/z/zf/zfz/zfz_698F8A1F-FE6A-4A26-B222-A536F56182C4.djhtm), [Reproduction of KINIK's Nov 27 issuer filing](https://moneydj.emega.com.tw/z/zf/zfz/zfz_96982FDA-8BB0-487F-986D-E322E7F9F5D3.djhtm), [Issuer slides for the Nomura Singapore presentation](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=156020261203E001.pdf&functionName=t100sb02_1), [Taiwan Depository & Clearing Corporation conference calendar](https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=67) |
+| 🟢 **TODAY** · **ASPEED Technology** | 5274 | Previously released Q3 results. Separate original posting time unpublished here. | Separate new earnings call unpublished<br>🟢 **TODAY** — J.P. Morgan online Q3 results recap: Mon, Dec 21, 2026 · 5:30 pm PST (presentation) | [Issuer conference disclosure in the November exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Exchange-linked Q3 results materials](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=527420261112E002.pdf&functionName=t100sb02_1), [Exchange-linked Q3 results materials](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=527420261112E001.pdf&functionName=t100sb02_1), [Issuer’s conference notice in the December exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Full issuer notice reproduced by CNA](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BF%A1%E9%A9%8A%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0jp-morgan%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-093209318.html), [Issuer’s December briefing deck with Q3 results](https://mopsov.twse.com.tw/nas/STR/527420261221E001.pdf) |
 
-- **1560:** The Fubon briefing is Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 in Taipei) and reviews previously released Q3 results.
+- **5274:** The J.P. Morgan online presentation is Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 in Taipei). It reviews previously published Q3 results. Individual appointment times at the earlier multi-day events are unpublished.
 
 ## Europe
 
@@ -52,9 +52,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-- **Ta Liang Technology (3167, Taiwan):** The exchange lists a KGI Securities operating briefing for Dec 21 at 14:30 Taipei time. The filing gives an operating overview, and a quarterly results agenda remains unverified. **Sun, Dec 20, 2026 · 10:30 pm PST.** [Taiwan exchange December investor conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
-
-All five selected IBKR watchlists refreshed Dec 20. Membership matched Dec 19 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 27 local dates for events that may shift into the Pacific window. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange schedules, issuer filings and local calendars supplied cross-checks.
+All five selected IBKR watchlists refreshed Dec 21. Membership matched Dec 20 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 28 local dates for events that may shift into the Pacific window. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403, and the Taiwan OTC material-news feed timed out. Exchange calendars, issuer disclosures and filed slide decks supplied cross-checks.
 
 ## Schedule changes
 
@@ -333,6 +331,10 @@ All five selected IBKR watchlists refreshed Dec 20. Membership matched Dec 19 (U
 - **2026-12-18:** Micron’s issuer release establishes its actual publication on Thu Dec 17 at 1:01 p.m. PST (4:01 p.m. EST). The two separate call times are unchanged.
 
 - **2026-12-18:** Favite’s exchange-filed deck confirms that the Taishin Securities briefing reviewed results through Q3. The presentation took place Thu Dec 17 at 9:30 p.m. PST (Fri Dec 18 at 13:30 Taipei) and is now in the event history.
+
+- **2026-12-21:** ASPEED’s exchange notice and results deck confirm a J.P. Morgan online Q3 recap for Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 at 09:30 Taipei).
+
+- **2026-12-21:** Ta Liang’s newly filed deck confirms that the KGI Securities briefing reviewed Q3 and nine-month results. It took place Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 at 14:30 Taipei) and is now in the event history.
 
 ## Updates and history
 

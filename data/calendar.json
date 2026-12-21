@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-20 08:58 AM PST",
+  "updated_at_pacific": "2026-12-21 09:08 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -5119,7 +5119,7 @@
         "at": "2026-11-11T14:30:00+08:00",
         "type": "presentation"
       },
-      "source_timing": "Issuer/exchange-affiliated filing schedules a company-hosted Nov 11, 2026 14:30 Taipei online presentation of already published financial numbers and operating performance. The filing does not explicitly name the quarter. The newest deck linked from the Citi notice has a Q3 2026 income statement and EPS. The calendar lists Nov 23 at 09:00 Taipei. The exchange disclosure gave Dec 3 at 09:30 Taipei. The newly available issuer deck includes the Q3 2026 income statement. The presentation falls on Wed Dec 2 at 5:30 p.m. PST.",
+      "source_timing": "Issuer/exchange-affiliated filing schedules a company-hosted Nov 11, 2026 14:30 Taipei online presentation of already published financial numbers and operating performance. The filing does not explicitly name the quarter. The newest deck linked from the Citi notice has a Q3 2026 income statement and EPS. The calendar lists Nov 23 at 09:00 Taipei. The exchange disclosure gave Dec 3 at 09:30 Taipei. The newly available issuer deck includes the Q3 2026 income statement. The presentation falls on Wed Dec 2 at 5:30 p.m. PST. The Dec 21 KGI Securities notice lists 14:30 Taipei. Its attached issuer deck includes Q3 and nine-month financial results.",
       "sources": [
         {
           "label": "Issuer financial-results presentation disclosure",
@@ -5136,14 +5136,18 @@
         {
           "label": "Issuer-filed results presentation",
           "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=316720261203E001.pdf&functionName=t100sb02_1"
+        },
+        {
+          "label": "Issuer’s KGI briefing deck with Q3 and nine-month results",
+          "url": "https://mopsov.twse.com.tw/nas/STR/316720261221E001.pdf"
         }
       ],
-      "notes": "The Citi recap was scheduled for Sun Nov 22 at 5:00 p.m. PST, entirely before the current rolling window.",
-      "checked_on": "2026-12-03",
+      "notes": "The KGI briefing was held Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 in Taipei). The exchange-linked slide deck covers previously published Q3 and nine-month results.",
+      "checked_on": "2026-12-21",
       "confidence": "Issuer/exchange-published dated schedule; unpublished components remain explicit",
       "verification": {
-        "attempted_on": "2026-12-03",
-        "status": "Issuer conference time and Q3 income statement in the newly available deck verified. The presentation is now historical."
+        "attempted_on": "2026-12-21",
+        "status": "Issuer exchange notice verifies the 14:30 Taipei briefing. The exchange-filed deck contains Q3 and nine-month results. It falls before the current Pacific window."
       },
       "presentations": [
         {
@@ -5155,6 +5159,22 @@
           "type": "presentation",
           "label": "Cathay Securities Q3 results recap",
           "at": "2026-12-03T09:30:00+08:00"
+        },
+        {
+          "type": "presentation",
+          "label": "KGI Securities Q3 and nine-month results recap",
+          "at": "2026-12-21T14:30:00+08:00",
+          "source_timing": "The exchange notice gives Dec 21 at 14:30 Taipei. The issuer’s linked slide deck includes the Q3 and nine-month income statement."
+        }
+      ],
+      "schedule_history": [
+        {
+          "recorded_on": "2026-12-20",
+          "candidate": {
+            "at": "2026-12-21T14:30:00+08:00",
+            "type": "presentation"
+          },
+          "note": "The exchange lists a KGI Securities operating briefing for Dec 21 at 14:30 Taipei time. The filing gives an operating overview, and a quarterly results agenda remains unverified."
         }
       ]
     },
@@ -7494,6 +7514,18 @@
         {
           "label": "Exchange-linked Q3 results materials",
           "url": "https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=527420261112E001.pdf&functionName=t100sb02_1"
+        },
+        {
+          "label": "Issuer’s conference notice in the December exchange calendar",
+          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        },
+        {
+          "label": "Full issuer notice reproduced by CNA",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BF%A1%E9%A9%8A%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0jp-morgan%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-093209318.html"
+        },
+        {
+          "label": "Issuer’s December briefing deck with Q3 results",
+          "url": "https://mopsov.twse.com.tw/nas/STR/527420261221E001.pdf"
         }
       ],
       "confidence": "Issuer-disclosed event dates and exchange-linked Q3 results materials.",
@@ -7513,14 +7545,20 @@
           "local_end_date": "2026-11-19",
           "timezone": "Asia/Singapore",
           "note": "Listed conference opening Tue Nov 17 at 5:00 p.m. PST. Individual presentation times and the closing hour are unpublished."
+        },
+        {
+          "type": "presentation",
+          "label": "J.P. Morgan online Q3 results recap",
+          "at": "2026-12-22T09:30:00+08:00",
+          "source_timing": "The issuer’s MOPS notice schedules the J.P. Morgan online briefing for Dec 22, 2026 at 09:30 Taipei. The official deck includes a section on Q3 2026 financial results and the Q3 income statement."
         }
       ],
-      "source_timing": "Hong Kong Nov 16–17 at 14:00 HKT and Singapore Nov 18–19 at 09:00 SGT. Both linked investor decks specifically list Q3 financial results in the agenda.",
-      "notes": "These conference sessions reference previously released Q3 results. The dates and clocks are the issuer’s listed event times. Multi-day listings leave individual appointments unpublished.",
-      "checked_on": "2026-11-19",
+      "source_timing": "Hong Kong Nov 16–17 at 14:00 HKT and Singapore Nov 18–19 at 09:00 SGT. Both linked investor decks specifically list Q3 financial results in the agenda. The December issuer disclosure gives Dec 22 at 09:30 Taipei for the J.P. Morgan online briefing. The separately filed December presentation includes Q3 financial results.",
+      "notes": "The J.P. Morgan online presentation is Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 in Taipei). It reviews previously published Q3 results. Individual appointment times at the earlier multi-day events are unpublished.",
+      "checked_on": "2026-12-21",
       "verification": {
-        "attempted_on": "2026-11-19",
-        "status": "Exchange issuer disclosure reconfirmed the Singapore conference dates."
+        "attempted_on": "2026-12-21",
+        "status": "The MOPS notice and exchange calendar agree on the Dec 22 at 09:30 Taipei briefing time. The issuer’s exchange-filed slide deck explicitly includes Q3 financial results."
       }
     },
     {
@@ -9321,33 +9359,9 @@
         "attempted_on": "2026-12-03",
         "status": "Unconfirmed individual slot. Host dates and issuer's Q3 agenda verified."
       }
-    },
-    {
-      "ticker": "3167",
-      "company": "Ta Liang Technology",
-      "region": "Taiwan",
-      "watchlists": [
-        "Taiwan AI"
-      ],
-      "candidate": {
-        "at": "2026-12-21T14:30:00+08:00",
-        "type": "presentation"
-      },
-      "note": "The exchange lists a KGI Securities operating briefing for Dec 21 at 14:30 Taipei time. The filing gives an operating overview, and a quarterly results agenda remains unverified.",
-      "sources": [
-        {
-          "label": "Taiwan exchange December investor conference calendar",
-          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
-        }
-      ],
-      "checked_on": "2026-12-20",
-      "verification": {
-        "attempted_on": "2026-12-20",
-        "status": "The exchange notice and the full issuer filing confirm the 14:30 Taipei operating overview. The quarterly results agenda remains unverified."
-      }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 20. Membership matched Dec 19 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 27 local dates for events that may shift into the Pacific window. A supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange schedules, issuer filings and local calendars supplied cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 21. Membership matched Dec 20 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 28 local dates for events that may shift into the Pacific window. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403, and the Taiwan OTC material-news feed timed out. Exchange calendars, issuer disclosures and filed slide decks supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9900,36 +9914,44 @@
     {
       "date": "2026-12-18",
       "note": "Favite’s exchange-filed deck confirms that the Taishin Securities briefing reviewed results through Q3. The presentation took place Thu Dec 17 at 9:30 p.m. PST (Fri Dec 18 at 13:30 Taipei) and is now in the event history."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "ASPEED’s exchange notice and results deck confirm a J.P. Morgan online Q3 recap for Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 at 09:30 Taipei)."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "Ta Liang’s newly filed deck confirms that the KGI Securities briefing reviewed Q3 and nine-month results. It took place Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 at 14:30 Taipei) and is now in the event history."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-20",
-      "status": "All 74 entries screened using U.S. and global calendars through Dec 27. No qualifying schedule verified."
+      "screened_on": "2026-12-21",
+      "status": "All 74 entries screened using U.S. and global calendars through Dec 28. No qualifying schedule verified."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-20",
-      "status": "All 31 entries screened using Korea Exchange schedules, IRGO and local issuer filing indexes through Dec 27. A supplemental DART-derived feed returned HTTP 403. No qualifying schedule verified."
+      "screened_on": "2026-12-21",
+      "status": "All 31 entries screened using Korea Exchange schedules, IRGO and local issuer filing indexes through Dec 28. The supplemental DART-derived daily feed returned HTTP 403. No qualifying schedule verified."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-20",
-      "status": "All 67 entries screened using the latest JPX workbook, TDnet and Japanese calendars through Dec 27 local dates. No qualifying schedule verified."
+      "screened_on": "2026-12-21",
+      "status": "All 67 entries screened using the latest JPX workbook, Dec 21 TDnet disclosures and Japanese calendars through Dec 28 local dates. No qualifying schedule verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-20",
-      "status": "All 57 entries screened using exchange conference and material disclosures plus local calendars through Dec 27 local dates. KINIK’s Q3 results recap remains scheduled for Sun Dec 20 at 10:30 p.m. PST. Ta Liang’s quarterly results agenda remains unverified."
+      "screened_on": "2026-12-21",
+      "status": "All 57 entries screened using the exchange conference calendar, available material disclosures and local calendars through Dec 28 local dates. The Taiwan OTC material-news feed timed out. The issuer notices and decks confirm ASPEED’s in-window Q3 recap and Ta Liang’s historical Q3 recap."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-20",
-      "status": "All 10 entries screened using issuer and global calendars through Dec 27 local dates. ASML’s issuer report and STMicroelectronics’ published financial calendar supplied coverage for direct HTTP 403 responses. No qualifying schedule verified."
+      "screened_on": "2026-12-21",
+      "status": "All 10 entries screened using issuer and global calendars through Dec 28 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying schedule verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-26"
+  "window_start": "2026-12-21",
+  "window_end": "2026-12-27"
 }
