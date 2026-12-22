@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-21 09:08 AM PST",
+  "updated_at_pacific": "2026-12-22 09:01 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -7526,6 +7526,10 @@
         {
           "label": "Issuer’s December briefing deck with Q3 results",
           "url": "https://mopsov.twse.com.tw/nas/STR/527420261221E001.pdf"
+        },
+        {
+          "label": "Published transcript of ASPEED’s Dec 22 Taipei Q3 recap",
+          "url": "https://statementdog.com/analysis/5274/earnings-calls/675"
         }
       ],
       "confidence": "Issuer-disclosed event dates and exchange-linked Q3 results materials.",
@@ -7554,11 +7558,11 @@
         }
       ],
       "source_timing": "Hong Kong Nov 16–17 at 14:00 HKT and Singapore Nov 18–19 at 09:00 SGT. Both linked investor decks specifically list Q3 financial results in the agenda. The December issuer disclosure gives Dec 22 at 09:30 Taipei for the J.P. Morgan online briefing. The separately filed December presentation includes Q3 financial results.",
-      "notes": "The J.P. Morgan online presentation is Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 in Taipei). It reviews previously published Q3 results. Individual appointment times at the earlier multi-day events are unpublished.",
-      "checked_on": "2026-12-21",
+      "notes": "The J.P. Morgan online presentation took place Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 in Taipei) and reviewed previously published Q3 results. Individual appointment times at the earlier multi-day events are unpublished.",
+      "checked_on": "2026-12-22",
       "verification": {
-        "attempted_on": "2026-12-21",
-        "status": "The MOPS notice and exchange calendar agree on the Dec 22 at 09:30 Taipei briefing time. The issuer’s exchange-filed slide deck explicitly includes Q3 financial results."
+        "attempted_on": "2026-12-22",
+        "status": "The exchange notice and issuer deck reconfirm the Dec 22 at 09:30 Taipei schedule. The published transcript corroborates that the briefing reviewed Q3 results. Its Pacific date is Dec 21."
       }
     },
     {
@@ -9361,7 +9365,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 21. Membership matched Dec 20 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 28 local dates for events that may shift into the Pacific window. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403, and the Taiwan OTC material-news feed timed out. Exchange calendars, issuer disclosures and filed slide decks supplied cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 22. Membership matched Dec 21 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 29 local dates for events that may shift into the Pacific window. The Taiwan OTC material-news feed responded today. Supplemental filing and issuer requests returned some HTTP 403 responses. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9927,31 +9931,31 @@
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-21",
-      "status": "All 74 entries screened using U.S. and global calendars through Dec 28. No qualifying schedule verified."
+      "screened_on": "2026-12-22",
+      "status": "All 74 entries screened using U.S. and global earnings calendars through Dec 29 and issuer materials for candidates. No qualifying schedule verified."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-21",
-      "status": "All 31 entries screened using Korea Exchange schedules, IRGO and local issuer filing indexes through Dec 28. The supplemental DART-derived daily feed returned HTTP 403. No qualifying schedule verified."
+      "screened_on": "2026-12-22",
+      "status": "All 31 entries screened using Korea Exchange schedules, IRGO and local issuer filing indexes through Dec 29. The supplemental DART-derived daily feed returned HTTP 403. No qualifying schedule verified."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-21",
-      "status": "All 67 entries screened using the latest JPX workbook, Dec 21 TDnet disclosures and Japanese calendars through Dec 28 local dates. No qualifying schedule verified."
+      "screened_on": "2026-12-22",
+      "status": "All 67 entries screened using the latest JPX workbook, Dec 22 TDnet disclosures and Japanese calendars through Dec 29 local dates. No qualifying schedule verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-21",
-      "status": "All 57 entries screened using the exchange conference calendar, available material disclosures and local calendars through Dec 28 local dates. The Taiwan OTC material-news feed timed out. The issuer notices and decks confirm ASPEED’s in-window Q3 recap and Ta Liang’s historical Q3 recap."
+      "screened_on": "2026-12-22",
+      "status": "All 57 entries screened using exchange conference notices, both material-news feeds and local calendars through Dec 29 local dates. ASPEED’s Dec 22 Taipei results briefing falls on Dec 21 Pacific and remains in history. No qualifying in-window schedule verified."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-21",
-      "status": "All 10 entries screened using issuer and global calendars through Dec 28 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying schedule verified."
+      "screened_on": "2026-12-22",
+      "status": "All 10 entries screened using issuer and global calendars through Dec 29 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying schedule verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-27"
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-28"
 }

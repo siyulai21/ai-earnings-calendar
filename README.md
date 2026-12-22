@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Mon, Dec 21, 2026–Sun, Dec 27, 2026 · Verified: 2026-12-21 09:08 AM PST**
+**Next 7 days: Tue, Dec 22, 2026–Mon, Dec 28, 2026 · Verified: 2026-12-22 09:01 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Mon, Dec 21, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Tue, Dec 22, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -12,7 +12,7 @@ Regions follow the selected IBKR watchlist groups: US AI, Korean AI, Japan AI, T
 
 Results releases and earnings calls are separate events. Before/after market open/close uses the relevant exchange; U.S. regular hours are 6:30 a.m.–1:00 p.m. Pacific. Session labels do not establish an exact release minute.
 
-**1 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
+**0 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
 
 [United States](#united-states) · [Korea](#korea) · [Japan](#japan) · [Taiwan](#taiwan) · [Europe](#europe)
 
@@ -30,11 +30,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 ## Taiwan
 
-| Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
-|---|---|---|---|---|
-| 🟢 **TODAY** · **ASPEED Technology** | 5274 | Previously released Q3 results. Separate original posting time unpublished here. | Separate new earnings call unpublished<br>🟢 **TODAY** — J.P. Morgan online Q3 results recap: Mon, Dec 21, 2026 · 5:30 pm PST (presentation) | [Issuer conference disclosure in the November exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Exchange-linked Q3 results materials](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=527420261112E002.pdf&functionName=t100sb02_1), [Exchange-linked Q3 results materials](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=527420261112E001.pdf&functionName=t100sb02_1), [Issuer’s conference notice in the December exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Full issuer notice reproduced by CNA](https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BF%A1%E9%A9%8A%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0jp-morgan%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-093209318.html), [Issuer’s December briefing deck with Q3 results](https://mopsov.twse.com.tw/nas/STR/527420261221E001.pdf) |
-
-- **5274:** The J.P. Morgan online presentation is Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 in Taipei). It reviews previously published Q3 results. Individual appointment times at the earlier multi-day events are unpublished.
+No company-confirmed earnings event identified in this window; see unresolved dates below.
 
 ## Europe
 
@@ -52,7 +48,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 21. Membership matched Dec 20 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 28 local dates for events that may shift into the Pacific window. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403, and the Taiwan OTC material-news feed timed out. Exchange calendars, issuer disclosures and filed slide decks supplied cross-checks.
+All five selected IBKR watchlists refreshed Dec 22. Membership matched Dec 21 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 29 local dates for events that may shift into the Pacific window. The Taiwan OTC material-news feed responded today. Supplemental filing and issuer requests returned some HTTP 403 responses. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.
 
 ## Schedule changes
 
