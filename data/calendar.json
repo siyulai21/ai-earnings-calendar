@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-22 09:01 AM PST",
+  "updated_at_pacific": "2026-12-23 08:58 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -9365,7 +9365,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 22. Membership matched Dec 21 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 29 local dates for events that may shift into the Pacific window. The Taiwan OTC material-news feed responded today. Supplemental filing and issuer requests returned some HTTP 403 responses. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 23. Membership matched Dec 22 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Dec 30 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some individual issuer requests returned HTTP 403. Exchange disclosures, issuer reports and alternate calendars supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9931,31 +9931,31 @@
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-22",
-      "status": "All 74 entries screened using U.S. and global earnings calendars through Dec 29 and issuer materials for candidates. No qualifying schedule verified."
+      "screened_on": "2026-12-23",
+      "status": "All 74 entries screened using U.S. and global earnings calendars through Dec 30. No qualifying in-window schedule verified."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-22",
-      "status": "All 31 entries screened using Korea Exchange schedules, IRGO and local issuer filing indexes through Dec 29. The supplemental DART-derived daily feed returned HTTP 403. No qualifying schedule verified."
+      "screened_on": "2026-12-23",
+      "status": "All 31 entries screened using Korea Exchange schedules, IRGO and local issuer filing indexes through Dec 30. The supplemental DART-derived daily feed returned HTTP 403. No qualifying in-window schedule verified."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-22",
-      "status": "All 67 entries screened using the latest JPX workbook, Dec 22 TDnet disclosures and Japanese calendars through Dec 29 local dates. No qualifying schedule verified."
+      "screened_on": "2026-12-23",
+      "status": "All 67 entries screened using the latest JPX workbook, Dec 23 TDnet disclosures and Japanese calendars through Dec 30 local dates. No qualifying in-window schedule verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-22",
-      "status": "All 57 entries screened using exchange conference notices, both material-news feeds and local calendars through Dec 29 local dates. ASPEED’s Dec 22 Taipei results briefing falls on Dec 21 Pacific and remains in history. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-23",
+      "status": "All 57 entries screened using exchange conference notices, both material-news feeds and local calendars through Dec 30 local dates. No qualifying in-window schedule verified."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-22",
-      "status": "All 10 entries screened using issuer and global calendars through Dec 29 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying schedule verified."
+      "screened_on": "2026-12-23",
+      "status": "All 10 entries screened using issuer and global calendars through Dec 30 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying in-window schedule verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-22",
-  "window_end": "2026-12-28"
+  "window_start": "2026-12-23",
+  "window_end": "2026-12-29"
 }
