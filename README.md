@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Sun, Dec 27, 2026–Sat, Jan 02, 2027 · Verified: 2026-12-27 09:07 AM PST**
+**Next 7 days: Mon, Dec 28, 2026–Sun, Jan 03, 2027 · Verified: 2026-12-28 09:06 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Sun, Dec 27, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Mon, Dec 28, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -48,7 +48,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 27. Membership matched Dec 26 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 3 local dates for events that may shift into the Pacific window. The direct Taiwan OTC material-news request timed out and its dated query succeeded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.
+All five selected IBKR watchlists refreshed Dec 28. Membership matched Dec 27 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 4 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.
 
 ## Schedule changes
 
