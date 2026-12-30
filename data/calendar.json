@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-29 09:06 AM PST",
+  "updated_at_pacific": "2026-12-30 09:03 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -1424,7 +1424,7 @@
         "at": "2026-10-29T16:00:00+08:00",
         "type": "presentation"
       },
-      "source_timing": "Taiwan exchange-affiliated conference disclosure: Q3 financial / operating presentation 2026-10-29T16:00:00+08:00 (Asia/Taipei). The Citi Corporate Day disclosure lists Nov 24 at 14:00 Taipei and links the issuer's Q3 overview with a quarterly income statement and balance-sheet summary. The Taishin forum notice lists Nov 26 at 14:00 Taipei and links the same Q3 materials as Citi. The issuer lists the joint Tech Tour on Dec 1 at 15:00 Taipei and links its Q3 quarterly income statement and balance-sheet deck. The issuer notice for Dec 3 lists 15:40 Taipei and links the same Q3 quarterly income statement and balance-sheet deck as its earlier recaps. The Dec 9 issuer filing lists 14:00 Taipei and links the same quarterly financial deck as the other Q3 recaps.",
+      "source_timing": "Taiwan exchange-affiliated conference disclosure: Q3 financial / operating presentation 2026-10-29T16:00:00+08:00 (Asia/Taipei). The Citi Corporate Day disclosure lists Nov 24 at 14:00 Taipei and links the issuer's Q3 overview with a quarterly income statement and balance-sheet summary. The Taishin forum notice lists Nov 26 at 14:00 Taipei and links the same Q3 materials as Citi. The issuer lists the joint Tech Tour on Dec 1 at 15:00 Taipei and links its Q3 quarterly income statement and balance-sheet deck. The issuer notice for Dec 3 lists 15:40 Taipei and links the same Q3 quarterly income statement and balance-sheet deck as its earlier recaps. The Dec 9 issuer filing lists 14:00 Taipei and links the same quarterly financial deck as the other Q3 recaps. The Dec 30 issuer filing gives a Jan 6–7 date range for Nomura CES in Las Vegas, lists 00:00 with no timezone, and links the earlier issuer Q3 deck. A separate participant identifies Jan 5–6 as the Las Vegas conference dates. YAGEO’s individual appointment remains unpublished.",
       "sources": [
         {
           "label": "Schedule source",
@@ -1441,13 +1441,25 @@
         {
           "label": "Issuer notice in the December exchange calendar",
           "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12"
+        },
+        {
+          "label": "Issuer notice in the January exchange calendar",
+          "url": "https://irengage.taiwanindex.com.tw/ConferenceList?Year=2027&Month=1"
+        },
+        {
+          "label": "Full YAGEO filing with listed dates and location",
+          "url": "https://news.cnyes.com/news/id/6709123"
+        },
+        {
+          "label": "Tower Semiconductor filing for the same Las Vegas conference",
+          "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm"
         }
       ],
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-30",
       "confidence": "Source-backed scheduled event; unknown release timing stated separately",
       "verification": {
-        "attempted_on": "2026-12-08",
-        "status": "The current exchange schedule reconfirms the KGI date, time and attached Q3 slides."
+        "attempted_on": "2026-12-30",
+        "status": "The January exchange listing links YAGEO’s Q3 deck to its CES investor briefing. The issuer’s filed date range and the Las Vegas dates reported by another participant do not establish a specific time for YAGEO."
       },
       "presentations": [
         {
@@ -1474,9 +1486,19 @@
           "type": "presentation",
           "label": "KGI Securities Q3 results recap",
           "at": "2026-12-09T14:00:00+08:00"
+        },
+        {
+          "type": "presentation",
+          "label": "Nomura CES investor briefing with Q3 results materials",
+          "possible_pacific_dates": [
+            "2027-01-05",
+            "2027-01-07"
+          ],
+          "note": "Possible Tue, Jan 05 through Thu, Jan 07, 2027 PST. The Jan 6–7 filing does not identify a timezone or a company appointment time.",
+          "source_timing": "The YAGEO filing gives Jan 6–7 with a 00:00 listing and no timezone, at The Cosmopolitan of Las Vegas. The attached issuer slides contain Q3 results. Tower Semiconductor’s separate filing places the same Nomura conference on Jan 5–6 in Las Vegas without establishing YAGEO’s appointment."
         }
       ],
-      "notes": "The Citi and Taishin recaps of published Q3 results are Mon Nov 23 and Wed Nov 25, both at 10:00 p.m. PST. The additional Jefferies and Fubon Q3 recap is Mon Nov 30 at 11:00 p.m. PST."
+      "notes": "The CES investor briefing uses previously released Q3 materials. The issuer’s Jan 6–7 listing does not state a timezone. Jan 5–7 PST remains possible, and the company’s appointment and release timing are unpublished for this event."
     },
     {
       "id": "ASM-2026Q3-rolling",
@@ -9365,7 +9387,7 @@
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 29. Membership matched Dec 28 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 5 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 30. Membership matched Dec 29 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 6 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9926,36 +9948,40 @@
     {
       "date": "2026-12-21",
       "note": "Ta Liang’s newly filed deck confirms that the KGI Securities briefing reviewed Q3 and nine-month results. It took place Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 at 14:30 Taipei) and is now in the event history."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Added YAGEO’s Nomura CES briefing linked to its Q3 results materials. The filing gives Jan 6–7 without a timezone or confirmed appointment, so the possible Jan 5–7 PST range overlaps the end of the window."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-29",
-      "status": "All 74 entries screened using U.S. and global earnings calendars through Jan 5. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-30",
+      "status": "All 74 entries screened using U.S. and global earnings calendars and issuer disclosures through Jan 6. No qualifying in-window schedule verified."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-29",
-      "status": "All 31 entries screened using December and January Korea Exchange schedules, IRGO and local issuer filing indexes through Jan 5. The supplemental DART-derived daily feed returned HTTP 403. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-30",
+      "status": "All 31 entries screened using December and January Korea Exchange schedules, IRGO and local issuer filing indexes through Jan 6. The supplemental DART-derived daily feed returned HTTP 403. No qualifying in-window schedule verified."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-29",
-      "status": "All 67 entries screened using the latest JPX workbook, Dec 29 TDnet disclosures and Japanese broker calendars through Jan 5 local dates. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-30",
+      "status": "All 67 entries screened using the latest JPX workbook, Dec 30 TDnet disclosures and Japanese broker calendars through Jan 6 local dates. No qualifying in-window schedule verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-29",
-      "status": "All 57 entries screened using December and January exchange conference notices, both material-news feeds and local calendars through Jan 5 local dates. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-30",
+      "status": "All 57 entries screened using December and January exchange conference notices, both material-news feeds and local calendars through Jan 6 local dates. YAGEO’s exchange-linked Q3 materials and possible Pacific date range are recorded."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-29",
-      "status": "All 10 entries screened using issuer and global calendars through Jan 5 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-30",
+      "status": "All 10 entries screened using issuer and global calendars through Jan 6 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying in-window schedule verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-04"
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-05"
 }

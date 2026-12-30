@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Tue, Dec 29, 2026–Mon, Jan 04, 2027 · Verified: 2026-12-29 09:06 AM PST**
+**Next 7 days: Wed, Dec 30, 2026–Tue, Jan 05, 2027 · Verified: 2026-12-30 09:03 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Tue, Dec 29, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Wed, Dec 30, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -12,7 +12,7 @@ Regions follow the selected IBKR watchlist groups: US AI, Korean AI, Japan AI, T
 
 Results releases and earnings calls are separate events. Before/after market open/close uses the relevant exchange; U.S. regular hours are 6:30 a.m.–1:00 p.m. Pacific. Session labels do not establish an exact release minute.
 
-**0 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
+**1 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
 
 [United States](#united-states) · [Korea](#korea) · [Japan](#japan) · [Taiwan](#taiwan) · [Europe](#europe)
 
@@ -30,7 +30,11 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 ## Taiwan
 
-No company-confirmed earnings event identified in this window; see unresolved dates below.
+| Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
+|---|---|---|---|---|
+| Yageo | 2327 | Separate release time unpublished | Call or presentation scheduled before this window<br>Nomura CES investor briefing with Q3 results materials: Possible Tue, Jan 05 through Thu, Jan 07, 2027 PST. The Jan 6–7 filing does not identify a timezone or a company appointment time. (presentation) | [Schedule source](https://irengage.taiwanindex.com.tw/conferenceList), [Issuer schedule in the November exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Issuer slides linked from the exchange](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=232720261105E001.pdf&functionName=t100sb02_1), [Issuer notice in the December exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Issuer notice in the January exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2027&Month=1), [Full YAGEO filing with listed dates and location](https://news.cnyes.com/news/id/6709123), [Tower Semiconductor filing for the same Las Vegas conference](https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm) |
+
+- **2327:** The CES investor briefing uses previously released Q3 materials. The issuer’s Jan 6–7 listing does not state a timezone. Jan 5–7 PST remains possible, and the company’s appointment and release timing are unpublished for this event.
 
 ## Europe
 
@@ -48,7 +52,7 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 29. Membership matched Dec 28 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 5 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.
+All five selected IBKR watchlists refreshed Dec 30. Membership matched Dec 29 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 6 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.
 
 ## Schedule changes
 
@@ -331,6 +335,8 @@ All five selected IBKR watchlists refreshed Dec 29. Membership matched Dec 28 (U
 - **2026-12-21:** ASPEED’s exchange notice and results deck confirm a J.P. Morgan online Q3 recap for Mon Dec 21 at 5:30 p.m. PST (Tue Dec 22 at 09:30 Taipei).
 
 - **2026-12-21:** Ta Liang’s newly filed deck confirms that the KGI Securities briefing reviewed Q3 and nine-month results. It took place Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 at 14:30 Taipei) and is now in the event history.
+
+- **2026-12-30:** Added YAGEO’s Nomura CES briefing linked to its Q3 results materials. The filing gives Jan 6–7 without a timezone or confirmed appointment, so the possible Jan 5–7 PST range overlaps the end of the window.
 
 ## Updates and history
 
