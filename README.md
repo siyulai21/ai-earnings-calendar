@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Wed, Dec 30, 2026–Tue, Jan 05, 2027 · Verified: 2026-12-30 09:03 AM PST**
+**Next 7 days: Thu, Dec 31, 2026–Wed, Jan 06, 2027 · Verified: 2026-12-31 09:08 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Wed, Dec 30, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Thu, Dec 31, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -12,7 +12,7 @@ Regions follow the selected IBKR watchlist groups: US AI, Korean AI, Japan AI, T
 
 Results releases and earnings calls are separate events. Before/after market open/close uses the relevant exchange; U.S. regular hours are 6:30 a.m.–1:00 p.m. Pacific. Session labels do not establish an exact release minute.
 
-**1 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
+**4 identified company results schedules overlap this window.** A row is included when either its release or call/presentation overlaps. Date-only ranges may overlap; they do not confirm one Pacific date. Dates and times reflect cited schedules, not certification that an event occurred.
 
 [United States](#united-states) · [Korea](#korea) · [Japan](#japan) · [Taiwan](#taiwan) · [Europe](#europe)
 
@@ -26,15 +26,25 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 ## Japan
 
-No company-confirmed earnings event identified in this window; see unresolved dates below.
+| Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
+|---|---|---|---|---|
+| Osaka Organic Chemical Industry | 4187 | Possible Wed, Jan 06, 2027 through Thu, Jan 07, 2027 PST; time unpublished (source date 2027-01-07, Asia/Tokyo) | Separate call or presentation schedule unpublished | [JPX issuer-reported results schedule](https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx), [Japanese earnings calendar cross-check](https://finance.yahoo.co.jp/quote/4187.T/financials) |
+| Rorze | 6323 | Wed, Jan 06, 2027 · 10:30 pm PST | Separate call or presentation schedule unpublished | [Rorze investor calendar](https://www.rorze.com/ir/calender/), [JPX issuer-reported results schedule](https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx) |
+
+- **6323:** The Q3 release is Wed Jan 6 at 10:30 p.m. PST (Thu Jan 7 in Japan).
+
+- **4187:** The date-only release can fall on Jan 6 or Jan 7 PST.
 
 ## Taiwan
 
 | Company | Ticker | Results release — Pacific | Call / presentation — Pacific | Sources |
 |---|---|---|---|---|
+| MediaTek | 2454 | Separate release timestamp unpublished | Call or presentation scheduled before this window<br>Macquarie investor roadshow with Q3 results materials: Possible Sun, Jan 03 through Tue, Jan 05, 2027 PST. The filing lists Jan 4–5 and 09:00 with no timezone or individual appointment hours. (presentation) | [Exchange-affiliated company disclosure](https://irengage.taiwanindex.com.tw/conferenceList), [Company financial information](https://www.mediatek.com/investor-relations/financial-information), [Full MediaTek exchange filing for the Macquarie roadshow](https://news.cnyes.com/news/id/6710597), [Issuer Q3 slides filed with the exchange](https://mopsov.twse.com.tw/nas/STR/245420261030E001.pdf) |
 | Yageo | 2327 | Separate release time unpublished | Call or presentation scheduled before this window<br>Nomura CES investor briefing with Q3 results materials: Possible Tue, Jan 05 through Thu, Jan 07, 2027 PST. The Jan 6–7 filing does not identify a timezone or a company appointment time. (presentation) | [Schedule source](https://irengage.taiwanindex.com.tw/conferenceList), [Issuer schedule in the November exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=11), [Issuer slides linked from the exchange](https://mopsov.twse.com.tw/server-java/FileDownLoad?step=9&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&fileName=232720261105E001.pdf&functionName=t100sb02_1), [Issuer notice in the December exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12), [Issuer notice in the January exchange calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2027&Month=1), [Full YAGEO filing with listed dates and location](https://news.cnyes.com/news/id/6709123), [Tower Semiconductor filing for the same Las Vegas conference](https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm) |
 
 - **2327:** The CES investor briefing uses previously released Q3 materials. The issuer’s Jan 6–7 listing does not state a timezone. Jan 5–7 PST remains possible, and the company’s appointment and release timing are unpublished for this event.
+
+- **2454:** MediaTek’s California roadshow uses previously released Q3 materials. The filing’s Jan 4–5 dates can overlap Jan 3–5 PST depending on the timezone of its listing.
 
 ## Europe
 
@@ -52,7 +62,11 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Taiwan Semiconductor Manufacturing Company (2330, Taiwan):** A public copy of the Scottsdale conference agenda indicates a Dec 2 12:55 p.m. Arizona slot. The accessible UBS agenda and Taiwan issuer filing do not establish the individual slot. The previously verified date range remains in the Taiwan table. **Wed, Dec 02, 2026 · 11:55 am PST.** [Public agenda copy, Dec 2 sessions](https://www.docdroid.com/file/download/drwqHL7/ubs-global-tech-ai-conference-2026-agenda-pdf.pdf#page=15), [UBS host agenda](https://internal-eventplus.ubs.com/Registration/agenda?productGroupGUID=3fda2fd2-799e-4fc5-8796-dd01275380d1), [Taiwan exchange conference calendar](https://irengage.taiwanindex.com.tw/ConferenceList?Year=2026&Month=12)
 
-All five selected IBKR watchlists refreshed Dec 30. Membership matched Dec 29 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 6 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.
+- **Ta Liang Technology (3167, Taiwan):** The issuer lists an operating overview at Citi’s Jan 7–8 Hong Kong summit. A quarterly results agenda or deck is still unverified. **Possible Wed, Jan 06, 2027 through Fri, Jan 08, 2027 PST; time unpublished (source date 2027-01-07 through 2027-01-08, Asia/Hong_Kong); The notice lists an 11:00 Hong Kong start; individual appointments are unpublished.** [Full Ta Liang exchange filing](https://news.cnyes.com/news/id/6710551)
+
+- **Samsung Electronics (005930, Korea):** Korean reports estimate Q4 preliminary results on Jan 7–8 KST, with newer coverage favoring Jan 8. Samsung has yet to confirm a date or time. **Possible Wed, Jan 06, 2027 through Fri, Jan 08, 2027 PST; time unpublished (source date 2027-01-07 through 2027-01-08, Asia/Seoul).** [Samsung investor-relations calendar](https://www.samsung.com/sec/ir/ir-events-presentations/events/), [Korean press estimate for Jan 7–8](https://kr.investing.com/news/stock-market-news/article-2220687), [Korean press estimate for Jan 8](https://biz.heraldcorp.com/article/10985580?sec=004)
+
+All five selected IBKR watchlists refreshed Dec 31. Membership matched Dec 30 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 7 local dates for Pacific boundary events. The supplemental Korean filing feed returned HTTP 404. Taiwan’s January exchange conference page returned HTTP 521, and both material-news feeds, TDCC and issuer notices supplied cross-checks.
 
 ## Schedule changes
 
@@ -337,6 +351,10 @@ All five selected IBKR watchlists refreshed Dec 30. Membership matched Dec 29 (U
 - **2026-12-21:** Ta Liang’s newly filed deck confirms that the KGI Securities briefing reviewed Q3 and nine-month results. It took place Sun Dec 20 at 10:30 p.m. PST (Mon Dec 21 at 14:30 Taipei) and is now in the event history.
 
 - **2026-12-30:** Added YAGEO’s Nomura CES briefing linked to its Q3 results materials. The filing gives Jan 6–7 without a timezone or confirmed appointment, so the possible Jan 5–7 PST range overlaps the end of the window.
+
+- **2026-12-31:** Added Rorze’s issuer-confirmed Q3 release on Wed Jan 6 at 10:30 p.m. PST (Thu Jan 7 at 15:30 JST). JPX separately lists Osaka Organic Chemical Industry’s full-year release for Jan 7 JST, which may fall Jan 6–7 PST because the official clock is unpublished.
+
+- **2026-12-31:** Added MediaTek’s Macquarie roadshow linked to its earlier Q3 slides. The company lists Jan 4–5 without a timezone. The possible Pacific dates span Jan 3–5.
 
 ## Updates and history
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-30 09:03 AM PST",
+  "updated_at_pacific": "2026-12-31 09:08 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -1908,7 +1908,7 @@
         "at": "2026-10-30T15:00:00+08:00",
         "type": "presentation"
       },
-      "source_timing": "Exchange-affiliated company disclosure: Oct 30, 2026 at 15:00 Asia/Taipei, Q3 financial report and Q4 outlook presentation.",
+      "source_timing": "Exchange-affiliated company disclosure: Oct 30, 2026 at 15:00 Asia/Taipei, Q3 financial report and Q4 outlook presentation. The Dec 31 exchange filing lists a Jan 4–5 Macquarie roadshow in San Francisco and Los Angeles, 09:00 without a timezone. Its linked deck covers already published Q3 results. Appointment times and the last session’s end are unpublished.",
       "sources": [
         {
           "label": "Exchange-affiliated company disclosure",
@@ -1917,14 +1917,35 @@
         {
           "label": "Company financial information",
           "url": "https://www.mediatek.com/investor-relations/financial-information"
+        },
+        {
+          "label": "Full MediaTek exchange filing for the Macquarie roadshow",
+          "url": "https://news.cnyes.com/news/id/6710597"
+        },
+        {
+          "label": "Issuer Q3 slides filed with the exchange",
+          "url": "https://mopsov.twse.com.tw/nas/STR/245420261030E001.pdf"
         }
       ],
-      "checked_on": "2026-10-30",
+      "checked_on": "2026-12-31",
       "confidence": "Company-disclosed quarterly presentation time; separate release timestamp unknown",
       "verification": {
-        "attempted_on": "2026-10-30",
-        "status": "Current dated issuer/exchange schedule rechecked; unpublished timing remains explicit."
-      }
+        "attempted_on": "2026-12-31",
+        "status": "The new issuer filing establishes the venues and two stated dates. The attached deck verifies Q3 results content. No timezone or individual time was verified."
+      },
+      "presentations": [
+        {
+          "type": "presentation",
+          "label": "Macquarie investor roadshow with Q3 results materials",
+          "possible_pacific_dates": [
+            "2027-01-03",
+            "2027-01-05"
+          ],
+          "note": "Possible Sun, Jan 03 through Tue, Jan 05, 2027 PST. The filing lists Jan 4–5 and 09:00 with no timezone or individual appointment hours.",
+          "source_timing": "The Dec 31 issuer filing lists Jan 4–5, 2027, 09:00 with no timezone, in San Francisco and Los Angeles. Its linked issuer deck contains the previously published Q3 results."
+        }
+      ],
+      "notes": "MediaTek’s California roadshow uses previously released Q3 materials. The filing’s Jan 4–5 dates can overlap Jan 3–5 PST depending on the timezone of its listing."
     },
     {
       "id": "5214-2026Q3-rolling",
@@ -9244,6 +9265,73 @@
           "note": "The Taiwan exchange notice confirms a Taishin Securities investor briefing for Dec 18 at 13:30 Taipei. The notice and available company materials leave the quarterly results agenda unverified."
         }
       ]
+    },
+    {
+      "id": "6323-FY27Q3-rolling",
+      "ticker": "6323",
+      "company": "Rorze",
+      "region": "Japan",
+      "watchlists": [
+        "Japan AI"
+      ],
+      "release": {
+        "at": "2027-01-07T15:30:00+09:00"
+      },
+      "call": {
+        "note": "Separate call or presentation schedule unpublished"
+      },
+      "source_timing": "Rorze’s Japanese investor calendar schedules the fiscal February 2027 third-quarter results release for Jan 7, 2027 at 15:30 JST. The JPX workbook confirms the date and period.",
+      "confidence": "Issuer-published release date and clock",
+      "notes": "The Q3 release is Wed Jan 6 at 10:30 p.m. PST (Thu Jan 7 in Japan).",
+      "sources": [
+        {
+          "label": "Rorze investor calendar",
+          "url": "https://www.rorze.com/ir/calender/"
+        },
+        {
+          "label": "JPX issuer-reported results schedule",
+          "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx"
+        }
+      ],
+      "checked_on": "2026-12-31",
+      "verification": {
+        "attempted_on": "2026-12-31",
+        "status": "Date and distinct release time verified from the issuer calendar and cross-checked against JPX."
+      }
+    },
+    {
+      "id": "4187-FY26-results-rolling",
+      "ticker": "4187",
+      "company": "Osaka Organic Chemical Industry",
+      "region": "Japan",
+      "watchlists": [
+        "Japan AI"
+      ],
+      "release": {
+        "local_date": "2027-01-07",
+        "timezone": "Asia/Tokyo"
+      },
+      "call": {
+        "note": "Separate call or presentation schedule unpublished"
+      },
+      "source_timing": "JPX lists issuer 4187 for its fiscal November 2026 full-year results on Jan 7, 2027 Japan local time. It gives no release clock. Local secondary sources agree on the date and publish differing time estimates.",
+      "confidence": "Issuer-reported date in JPX schedule; time unpublished",
+      "notes": "The date-only release can fall on Jan 6 or Jan 7 PST.",
+      "sources": [
+        {
+          "label": "JPX issuer-reported results schedule",
+          "url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1218.xlsx"
+        },
+        {
+          "label": "Japanese earnings calendar cross-check",
+          "url": "https://finance.yahoo.co.jp/quote/4187.T/financials"
+        }
+      ],
+      "checked_on": "2026-12-31",
+      "verification": {
+        "attempted_on": "2026-12-31",
+        "status": "The JPX workbook confirms the date and fiscal period. The issuer calendar was unavailable on request; no official release clock was found."
+      }
     }
   ],
   "unresolved": [
@@ -9385,9 +9473,70 @@
         "attempted_on": "2026-12-03",
         "status": "Unconfirmed individual slot. Host dates and issuer's Q3 agenda verified."
       }
+    },
+    {
+      "ticker": "3167",
+      "company": "Ta Liang Technology",
+      "region": "Taiwan",
+      "watchlists": [
+        "Taiwan AI"
+      ],
+      "candidate": {
+        "local_date": "2027-01-07",
+        "local_end_date": "2027-01-08",
+        "timezone": "Asia/Hong_Kong",
+        "type": "presentation",
+        "note": "The notice lists an 11:00 Hong Kong start; individual appointments are unpublished"
+      },
+      "note": "The issuer lists an operating overview at Citi’s Jan 7–8 Hong Kong summit. A quarterly results agenda or deck is still unverified.",
+      "sources": [
+        {
+          "label": "Full Ta Liang exchange filing",
+          "url": "https://news.cnyes.com/news/id/6710551"
+        }
+      ],
+      "checked_on": "2026-12-31",
+      "verification": {
+        "attempted_on": "2026-12-31",
+        "status": "Issuer dates, venue and listed start checked. Quarterly results content remains unverified."
+      }
+    },
+    {
+      "ticker": "005930",
+      "company": "Samsung Electronics",
+      "region": "Korea",
+      "watchlists": [
+        "Korean AI"
+      ],
+      "candidate": {
+        "local_date": "2027-01-07",
+        "local_end_date": "2027-01-08",
+        "timezone": "Asia/Seoul",
+        "type": "release"
+      },
+      "note": "Korean reports estimate Q4 preliminary results on Jan 7–8 KST, with newer coverage favoring Jan 8. Samsung has yet to confirm a date or time.",
+      "sources": [
+        {
+          "label": "Samsung investor-relations calendar",
+          "url": "https://www.samsung.com/sec/ir/ir-events-presentations/events/"
+        },
+        {
+          "label": "Korean press estimate for Jan 7–8",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2220687"
+        },
+        {
+          "label": "Korean press estimate for Jan 8",
+          "url": "https://biz.heraldcorp.com/article/10985580?sec=004"
+        }
+      ],
+      "checked_on": "2026-12-31",
+      "verification": {
+        "attempted_on": "2026-12-31",
+        "status": "Issuer calendar and available exchange sources did not confirm a results date. Local reporting remains tentative."
+      }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 30. Membership matched Dec 29 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 6 local dates for events that may shift into the Pacific window. Both Taiwan material-news feeds responded. The supplemental Korean filing feed and some direct issuer requests returned HTTP 403. Exchange disclosures, issuer filings and alternate calendars supplied cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Dec 31. Membership matched Dec 30 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 7 local dates for Pacific boundary events. The supplemental Korean filing feed returned HTTP 404. Taiwan’s January exchange conference page returned HTTP 521, and both material-news feeds, TDCC and issuer notices supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -9952,36 +10101,44 @@
     {
       "date": "2026-12-30",
       "note": "Added YAGEO’s Nomura CES briefing linked to its Q3 results materials. The filing gives Jan 6–7 without a timezone or confirmed appointment, so the possible Jan 5–7 PST range overlaps the end of the window."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Added Rorze’s issuer-confirmed Q3 release on Wed Jan 6 at 10:30 p.m. PST (Thu Jan 7 at 15:30 JST). JPX separately lists Osaka Organic Chemical Industry’s full-year release for Jan 7 JST, which may fall Jan 6–7 PST because the official clock is unpublished."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Added MediaTek’s Macquarie roadshow linked to its earlier Q3 slides. The company lists Jan 4–5 without a timezone. The possible Pacific dates span Jan 3–5."
     }
   ],
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-30",
-      "status": "All 74 entries screened using U.S. and global earnings calendars and issuer disclosures through Jan 6. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-31",
+      "status": "All 74 entries screened using U.S. and global earnings calendars and issuer disclosures through Jan 7. No qualifying in-window schedule verified."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-30",
-      "status": "All 31 entries screened using December and January Korea Exchange schedules, IRGO and local issuer filing indexes through Jan 6. The supplemental DART-derived daily feed returned HTTP 403. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-31",
+      "status": "All 31 entries screened using December and January Korea Exchange schedules, IRGO and local issuer filing indexes through Jan 7. The supplemental DART-derived daily feed returned HTTP 404. Samsung’s preliminary-results date is tentative."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-30",
-      "status": "All 67 entries screened using the latest JPX workbook, Dec 30 TDnet disclosures and Japanese broker calendars through Jan 6 local dates. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-31",
+      "status": "All 67 entries screened using the latest JPX workbook, Dec 30 TDnet disclosures and Japanese broker calendars through Jan 7 local dates. Rorze’s issuer clock and Osaka Organic Chemical Industry’s date-only release were verified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-30",
-      "status": "All 57 entries screened using December and January exchange conference notices, both material-news feeds and local calendars through Jan 6 local dates. YAGEO’s exchange-linked Q3 materials and possible Pacific date range are recorded."
+      "screened_on": "2026-12-31",
+      "status": "All 57 entries screened through Jan 7 local dates using available exchange and alternative calendars. The January exchange calendar returned HTTP 521. Both material-news feeds, TDCC and available notices and decks supplied cross-checks for YAGEO, MediaTek and Ta Liang."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-30",
-      "status": "All 10 entries screened using issuer and global calendars through Jan 6 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying in-window schedule verified."
+      "screened_on": "2026-12-31",
+      "status": "All 10 entries screened using issuer and global calendars through Jan 7 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying in-window schedule verified."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-30",
-  "window_end": "2027-01-05"
+  "window_start": "2026-12-31",
+  "window_end": "2027-01-06"
 }
