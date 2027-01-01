@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "timezone": "America/Los_Angeles",
-  "updated_at_pacific": "2026-12-31 09:08 AM PST",
+  "updated_at_pacific": "2027-01-01 09:05 AM PST",
   "regions": [
     "United States",
     "Korea",
@@ -9495,10 +9495,10 @@
           "url": "https://news.cnyes.com/news/id/6710551"
         }
       ],
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "verification": {
-        "attempted_on": "2026-12-31",
-        "status": "Issuer dates, venue and listed start checked. Quarterly results content remains unverified."
+        "attempted_on": "2027-01-01",
+        "status": "Issuer filing still lists an operating overview. No quarterly results agenda or deck was found in available sources."
       }
     },
     {
@@ -9527,16 +9527,60 @@
         {
           "label": "Korean press estimate for Jan 8",
           "url": "https://biz.heraldcorp.com/article/10985580?sec=004"
+        },
+        {
+          "label": "Jan 1 Korean press estimate",
+          "url": "https://www.hankyung.com/article/202612313947i"
         }
       ],
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "verification": {
-        "attempted_on": "2026-12-31",
-        "status": "Issuer calendar and available exchange sources did not confirm a results date. Local reporting remains tentative."
+        "attempted_on": "2027-01-01",
+        "status": "Issuer calendars and available exchange sources showed no confirmed date. Jan 1 Korean press still estimates Jan 7–8 KST."
+      }
+    },
+    {
+      "ticker": "AEHR",
+      "company": "Aehr Test Systems",
+      "region": "United States",
+      "watchlists": [
+        "US AI"
+      ],
+      "candidate": {
+        "type": "release",
+        "possible_pacific_dates": [
+          "2027-01-07",
+          "2027-01-08"
+        ],
+        "note": "Early January estimates span Thu, Jan 7 through Fri, Jan 8, 2027 PST. Release time unpublished"
+      },
+      "note": "Third-party calendars project the fiscal Q2 release around Jan 7 or by Jan 8, while MarketScreener estimates Feb 4. The issuer has yet to announce a date or time.",
+      "sources": [
+        {
+          "label": "Aehr investor relations",
+          "url": "https://www.aehr.com/investor-relations/"
+        },
+        {
+          "label": "Jan 7 estimate",
+          "url": "https://stagsignal.com/stocks/aehr"
+        },
+        {
+          "label": "Jan 8 estimate",
+          "url": "https://tenetinvesting.com/stock/AEHR/earnings"
+        },
+        {
+          "label": "Feb 4 estimate",
+          "url": "https://www.marketscreener.com/quote/stock/AEHR-TEST-SYSTEMS-INC-8273/calendar/"
+        }
+      ],
+      "checked_on": "2027-01-01",
+      "verification": {
+        "attempted_on": "2027-01-01",
+        "status": "Issuer IR showed no fiscal Q2 schedule. Calendar estimates are unresolved."
       }
     }
   ],
-  "coverage_note": "All five selected IBKR watchlists refreshed Dec 31. Membership matched Dec 30 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 7 local dates for Pacific boundary events. The supplemental Korean filing feed returned HTTP 404. Taiwan’s January exchange conference page returned HTTP 521, and both material-news feeds, TDCC and issuer notices supplied cross-checks.",
+  "coverage_note": "All five selected IBKR watchlists refreshed Jan 1. Membership matched Dec 31 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review included Jan 8 local dates for events that could fall on Jan 7 Pacific. Source coverage was partial where the Korean supplemental filing feed and Taiwan’s January exchange conference page returned HTTP 404 and 521, respectively, Osaka Organic’s issuer calendar timed out, and direct ASML and STMicroelectronics calendar requests returned HTTP 403. Other issuer, exchange and broker sources supplied cross-checks.",
   "changes": [
     {
       "date": "2026-10-22",
@@ -10114,31 +10158,31 @@
   "coverage": [
     {
       "region": "United States",
-      "screened_on": "2026-12-31",
-      "status": "All 74 entries screened using U.S. and global earnings calendars and issuer disclosures through Jan 7. No qualifying in-window schedule verified."
+      "screened_on": "2027-01-01",
+      "status": "All 74 entries screened using U.S. and global earnings calendars and issuer disclosures. No in-window schedule was confirmed. Aehr Test Systems has conflicting estimates."
     },
     {
       "region": "Korea",
-      "screened_on": "2026-12-31",
-      "status": "All 31 entries screened using December and January Korea Exchange schedules, IRGO and local issuer filing indexes through Jan 7. The supplemental DART-derived daily feed returned HTTP 404. Samsung’s preliminary-results date is tentative."
+      "screened_on": "2027-01-01",
+      "status": "All 31 entries screened using December and January Korea Exchange schedules, IRGO and local issuer filing indexes through Jan 8. Supplemental daily filing-feed coverage was partial (HTTP 404). Samsung’s preliminary-results date remains tentative."
     },
     {
       "region": "Japan",
-      "screened_on": "2026-12-31",
-      "status": "All 67 entries screened using the latest JPX workbook, Dec 30 TDnet disclosures and Japanese broker calendars through Jan 7 local dates. Rorze’s issuer clock and Osaka Organic Chemical Industry’s date-only release were verified."
+      "screened_on": "2027-01-01",
+      "status": "All 67 entries screened using the JPX workbook, the latest available TDnet disclosures (Dec 30), and Japanese broker calendars through Jan 8 local dates. Rorze’s 15:30 JST release was reconfirmed. JPX confirmed Osaka Organic’s Jan 7 JST date. Issuer calendar access timed out, and the exact release time remains unverified."
     },
     {
       "region": "Taiwan",
-      "screened_on": "2026-12-31",
-      "status": "All 57 entries screened through Jan 7 local dates using available exchange and alternative calendars. The January exchange calendar returned HTTP 521. Both material-news feeds, TDCC and available notices and decks supplied cross-checks for YAGEO, MediaTek and Ta Liang."
+      "screened_on": "2027-01-01",
+      "status": "All 57 entries screened through Jan 8 local dates. Coverage of the January exchange conference calendar was partial (HTTP 521). Both material-news feeds, TDCC, available issuer notices and local calendars supplied cross-checks for YAGEO, MediaTek and Ta Liang."
     },
     {
       "region": "Europe",
-      "screened_on": "2026-12-31",
-      "status": "All 10 entries screened using issuer and global calendars through Jan 7 local dates. ASML’s issuer report and STMicroelectronics’ financial calendar supplied cross-checks for direct HTTP 403 responses. No qualifying in-window schedule verified."
+      "screened_on": "2027-01-01",
+      "status": "All 10 entries screened using issuer and global calendars through Jan 8 local dates. Direct ASML and STMicroelectronics calendar requests returned HTTP 403. ASML’s issuer report and STMicroelectronics’ published financial calendar supplied cross-checks. No in-window schedule was confirmed."
     }
   ],
   "window_type": "rolling_7_days",
-  "window_start": "2026-12-31",
-  "window_end": "2027-01-06"
+  "window_start": "2027-01-01",
+  "window_end": "2027-01-07"
 }

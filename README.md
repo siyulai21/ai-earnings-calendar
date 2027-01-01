@@ -1,10 +1,10 @@
 # AI earnings calendar
 
-**Next 7 days: Thu, Dec 31, 2026–Wed, Jan 06, 2027 · Verified: 2026-12-31 09:08 AM PST**
+**Next 7 days: Fri, Jan 01, 2027–Thu, Jan 07, 2027 · Verified: 2027-01-01 09:05 AM PST**
 
 The window includes today and the following six Pacific calendar dates. It advances every day, including Sundays. Today’s already-passed times remain until the next day; earlier dates are preserved in history.
 
-**Today markers — Thu, Dec 31, 2026 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
+**Today markers — Fri, Jan 01, 2027 (Pacific):** 🟢 **TODAY** = the scheduled release, call, or presentation falls on this date. 🟡 **POSSIBLY TODAY** = its possible timing range overlaps today and another date. Markers apply separately to each event column; a company is green if at least one component is today. Unknown timing stays unknown. Highlights advance with each daily refresh; snapshots retain their original date.
 
 All dates, weekdays, and clock times are in **America/Los_Angeles (Pacific time)**. PDT/PST adjusts with daylight saving time. Midnight means the start of the stated date.
 
@@ -64,9 +64,11 @@ No company-confirmed earnings event identified in this window; see unresolved da
 
 - **Ta Liang Technology (3167, Taiwan):** The issuer lists an operating overview at Citi’s Jan 7–8 Hong Kong summit. A quarterly results agenda or deck is still unverified. **Possible Wed, Jan 06, 2027 through Fri, Jan 08, 2027 PST; time unpublished (source date 2027-01-07 through 2027-01-08, Asia/Hong_Kong); The notice lists an 11:00 Hong Kong start; individual appointments are unpublished.** [Full Ta Liang exchange filing](https://news.cnyes.com/news/id/6710551)
 
-- **Samsung Electronics (005930, Korea):** Korean reports estimate Q4 preliminary results on Jan 7–8 KST, with newer coverage favoring Jan 8. Samsung has yet to confirm a date or time. **Possible Wed, Jan 06, 2027 through Fri, Jan 08, 2027 PST; time unpublished (source date 2027-01-07 through 2027-01-08, Asia/Seoul).** [Samsung investor-relations calendar](https://www.samsung.com/sec/ir/ir-events-presentations/events/), [Korean press estimate for Jan 7–8](https://kr.investing.com/news/stock-market-news/article-2220687), [Korean press estimate for Jan 8](https://biz.heraldcorp.com/article/10985580?sec=004)
+- **Samsung Electronics (005930, Korea):** Korean reports estimate Q4 preliminary results on Jan 7–8 KST, with newer coverage favoring Jan 8. Samsung has yet to confirm a date or time. **Possible Wed, Jan 06, 2027 through Fri, Jan 08, 2027 PST; time unpublished (source date 2027-01-07 through 2027-01-08, Asia/Seoul).** [Samsung investor-relations calendar](https://www.samsung.com/sec/ir/ir-events-presentations/events/), [Korean press estimate for Jan 7–8](https://kr.investing.com/news/stock-market-news/article-2220687), [Korean press estimate for Jan 8](https://biz.heraldcorp.com/article/10985580?sec=004), [Jan 1 Korean press estimate](https://www.hankyung.com/article/202612313947i)
 
-All five selected IBKR watchlists refreshed Dec 31. Membership matched Dec 30 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review screened through Jan 7 local dates for Pacific boundary events. The supplemental Korean filing feed returned HTTP 404. Taiwan’s January exchange conference page returned HTTP 521, and both material-news feeds, TDCC and issuer notices supplied cross-checks.
+- **Aehr Test Systems (AEHR, United States):** Third-party calendars project the fiscal Q2 release around Jan 7 or by Jan 8, while MarketScreener estimates Feb 4. The issuer has yet to announce a date or time. **Early January estimates span Thu, Jan 7 through Fri, Jan 8, 2027 PST. Release time unpublished.** [Aehr investor relations](https://www.aehr.com/investor-relations/), [Jan 7 estimate](https://stagsignal.com/stocks/aehr), [Jan 8 estimate](https://tenetinvesting.com/stock/AEHR/earnings), [Feb 4 estimate](https://www.marketscreener.com/quote/stock/AEHR-TEST-SYSTEMS-INC-8273/calendar/)
+
+All five selected IBKR watchlists refreshed Jan 1. Membership matched Dec 31 (US 74, Korea 31, Japan 67, Taiwan 57 and Europe 10, totaling 239 entries before issuer deduplication). The review included Jan 8 local dates for events that could fall on Jan 7 Pacific. Source coverage was partial where the Korean supplemental filing feed and Taiwan’s January exchange conference page returned HTTP 404 and 521, respectively, Osaka Organic’s issuer calendar timed out, and direct ASML and STMicroelectronics calendar requests returned HTTP 403. Other issuer, exchange and broker sources supplied cross-checks.
 
 ## Schedule changes
 
